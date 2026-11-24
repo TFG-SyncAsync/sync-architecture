@@ -1,200 +1,591 @@
-name,event_date,location
-"Oasis Live '27 | Ticket + Hotel Packages","2027-07-10T18:30:00Z","Estadi Olímpic Lluis Companys, Barcelona"
-"Oasis Live '27","2027-07-10T18:30:00Z","Estadi Olímpic Lluis Companys, Barcelona"
-"Oasis Live '27 | Ticket + Hotel Packages","2027-07-11T18:30:00Z","Estadi Olímpic Lluis Companys, Barcelona"
-"Oasis Live '27","2027-07-11T18:30:00Z","Estadi Olímpic Lluis Companys, Barcelona"
-"U2: The Greatest Show On Earth World Tour","2027-05-13T18:30:00Z","Estadi Olímpic Lluis Companys, Barcelona"
-"U2: The Greatest Show On Earth World Tour","2027-05-15T18:30:00Z","Estadi Olímpic Lluis Companys, Barcelona"
-"U2: The Greatest Show On Earth World Tour","2027-05-22T18:30:00Z","Estadio La Cartuja de Sevilla, Sevilla"
-"Olivia Rodrigo: The Unraveled Tour","2027-05-01T18:15:00Z","Palau Sant Jordi, Barcelona"
-"Olivia Rodrigo: The Unraveled Tour","2027-05-02T18:15:00Z","Palau Sant Jordi, Barcelona"
-"Olivia Rodrigo: The Unraveled Tour","2027-05-05T18:15:00Z","Palau Sant Jordi, Barcelona"
-"Olivia Rodrigo: The Unraveled Tour","2027-05-06T18:15:00Z","Palau Sant Jordi, Barcelona"
-"Gracie Abrams: The Look at My Life Tour","2027-05-27T19:00:00Z","Palau Sant Jordi, Barcelona"
-"Gracie Abrams: The Look at My Life Tour","2027-05-28T19:00:00Z","Palau Sant Jordi, Barcelona"
-"Harry Styles: Together, Together","2027-07-30T18:45:00Z","Estadio Riyadh Air Metropolitano, Madrid"
-"Harry Styles: Together, Together","2027-07-31T18:45:00Z","Estadio Riyadh Air Metropolitano, Madrid"
-"Harry Styles: Together, Together","2027-08-02T18:45:00Z","Estadio Riyadh Air Metropolitano, Madrid"
-"Noah Kahan: Icónica Occident Sevilla Fest","2027-07-07T20:00:00Z","Plaza de España, Sevilla"
-"Joe Bonamassa - 2026 EUROPE TOUR","2026-11-08T19:00:00Z","Palacio Vistalegre, Madrid"
-"aespa LIVE TOUR – SYNK : COMPLæXITY – in BARCELONA","2027-01-31T19:00:00Z","Palau Sant Jordi, Barcelona"
-"MORGAN JAY: la dolce vita tour","2027-05-17T18:30:00Z","Teatro Lope de Vega, Madrid"
-"Thirty Seconds to Mars Presents A Beautiful Lie vs This Is War | VIP","2027-04-08T18:30:00Z","Movistar Arena, Madrid"
-"Thirty Seconds to Mars Presents A Beautiful Lie vs This Is War","2027-04-08T18:30:00Z","Movistar Arena, Madrid"
-"Thirty Seconds to Mars Presents A Beautiful Lie vs This Is War","2027-04-09T18:30:00Z","Roig Arena, Valencia"
-"Thirty Seconds to Mars Presents A Beautiful Lie vs This Is War | VIP","2027-04-09T18:30:00Z","Roig Arena, Valencia"
-"Queens Of The Stone Age - Perfecth World Tour","2027-06-21T18:30:00Z","Roig Arena, Valencia"
-"Camilo","2027-06-19T19:00:00Z","Palau Sant Jordi, Barcelona"
-"Camilo","2027-06-27T19:30:00Z","Plaza de Toros de Granada, Granada"
-"Camilo","2027-07-03T19:00:00Z","Roig Arena, Valencia"
-"Camilo","2027-07-07T19:00:00Z","Movistar Arena, Madrid"
-"Camilo","2027-07-08T19:00:00Z","Movistar Arena, Madrid"
-"KAROL G - VIAJANDO POR EL MUNDO TROPITOUR","2027-06-03T18:00:00Z","Estadi Olímpic Lluis Companys, Barcelona"
-"KAROL G - VIAJANDO POR EL MUNDO TROPITOUR","2027-06-04T18:00:00Z","Estadi Olímpic Lluis Companys, Barcelona"
-"KAROL G - VIAJANDO POR EL MUNDO TROPITOUR","2027-06-11T18:00:00Z","Estadio La Cartuja de Sevilla, Sevilla"
-"KAROL G - VIAJANDO POR EL MUNDO TROPITOUR","2027-06-12T18:00:00Z","Estadio La Cartuja de Sevilla, Sevilla"
-"KAROL G - VIAJANDO POR EL MUNDO TROPITOUR","2027-06-13T18:00:00Z","Estadio La Cartuja de Sevilla, Sevilla"
-"KAROL G - VIAJANDO POR EL MUNDO TROPITOUR","2027-06-24T18:00:00Z","Estadio Riyadh Air Metropolitano, Madrid"
-"KAROL G - VIAJANDO POR EL MUNDO TROPITOUR","2027-06-25T18:00:00Z","Estadio Riyadh Air Metropolitano, Madrid"
-"KAROL G - VIAJANDO POR EL MUNDO TROPITOUR","2027-06-26T18:00:00Z","Estadio Riyadh Air Metropolitano, Madrid"
-"KAROL G - VIAJANDO POR EL MUNDO TROPITOUR","2027-06-27T18:00:00Z","Estadio Riyadh Air Metropolitano, Madrid"
-"Jay Wheeler","2026-12-07T19:30:00Z","Palacio de Dep. Martín Carpena, Málaga"
-"Jay Wheeler","2026-12-08T19:30:00Z","Roig Arena, Valencia"
-"Jay Wheeler","2026-12-10T19:30:00Z","Bilbao Arena Miribilla, Bilbao"
-"Jay Wheeler","2026-12-13T19:30:00Z","Movistar Arena, Madrid"
-"Jay Wheeler","2026-12-19T19:30:00Z","Palau Sant Jordi, Barcelona"
-"Muse - The Wow! Signal Europa Tour","2027-01-19T20:00:00Z","Movistar Arena, Madrid"
-"Muse - The Wow! Signal Europa Tour","2027-01-20T20:00:00Z","Movistar Arena, Madrid"
-"Muse - The Wow! Signal Europa Tour","2027-01-23T20:00:00Z","Roig Arena, Valencia"
-"Muse - The Wow! Signal Europa Tour","2027-01-24T20:00:00Z","Roig Arena, Valencia"
-"KALEO - Way Down We Go Tour","2027-03-14T19:30:00Z","Live Las Ventas, Madrid"
-"KALEO - Way Down We Go Tour","2027-03-15T19:30:00Z","Sala Razzmatazz 1, Barcelona"
-"Squeeze","2027-03-14T20:00:00Z","Auditorio Roig Arena, Valencia"
-"Palaye Royale -The Amsterdamage World Tour '27","2027-04-05T18:30:00Z","La Riviera, Madrid"
-"Hombres G - Los Mejores Años de nuestra vida | VIP Packages","2026-11-14T20:00:00Z","Roig Arena, Valencia"
-"Hombres G - Los Mejores Años de nuestra vida","2026-11-14T20:00:00Z","Roig Arena, Valencia"
-"Hombres G - Los Mejores Años de nuestra vida","2026-11-21T20:00:00Z","Pabellón Príncipe Felipe, Zaragoza"
-"Hombres G - Los Mejores Años de nuestra vida | VIP Packages","2026-11-21T20:00:00Z","Pabellón Príncipe Felipe, Zaragoza"
-"Hombres G - Los Mejores Años de nuestra vida | VIP Packages","2026-11-28T20:00:00Z","Navarra Arena, Pamplona/Iruña"
-"Hombres G - Los Mejores Años de nuestra vida","2026-11-28T20:00:00Z","Navarra Arena, Pamplona/Iruña"
-"Hombres G - Los Mejores Años de nuestra vida","2026-12-05T20:00:00Z","Coliseum, A Coruña"
-"Hombres G - Los Mejores Años de nuestra vida | VIP Packages","2026-12-05T20:00:00Z","Coliseum, A Coruña"
-"Hombres G - Los Mejores Años de nuestra vida | VIP Packages","2026-12-11T20:00:00Z","Movistar Arena, Madrid"
-"Hombres G - Los Mejores Años de nuestra vida","2026-12-11T20:00:00Z","Movistar Arena, Madrid"
-"Hombres G - Los Mejores Años de nuestra vida | VIP Packages","2026-12-12T20:00:00Z","Movistar Arena, Madrid"
-"Hombres G - Los Mejores Años de nuestra vida","2026-12-12T20:00:00Z","Movistar Arena, Madrid"
-"Marisela","2026-11-22T20:00:00Z","Live Las Ventas, Madrid"
-"Ricky Gervais - Legend","2027-02-27T18:30:00Z","Olimpic Arena Badalona, Badalona"
-"Yandel","2026-11-09T20:00:00Z","Movistar Arena, Madrid"
-"Yandel","2026-11-13T20:00:00Z","Movistar Arena, Madrid"
-"Artemas - LOVERCORE / GETTING UP TO NO GOOD Tour","2026-11-18T19:30:00Z","Sala Apolo, Barcelona"
-"HATSUNE MIKU - MIKU EXPO 2026 EUROPE","2026-11-24T19:30:00Z","Palacio Vistalegre, Madrid"
-"HATSUNE MIKU - MIKU EXPO 2026 EUROPE | VIP Packages","2026-11-24T19:30:00Z","Palacio Vistalegre, Madrid"
-"HATSUNE MIKU - MIKU EXPO 2026 EUROPE | VIP Packages","2026-11-25T19:30:00Z","Palacio Vistalegre, Madrid"
-"HATSUNE MIKU - MIKU EXPO 2026 EUROPE","2026-11-25T19:30:00Z","Palacio Vistalegre, Madrid"
-"THE WARNING: Everything's Falling World Tour","2027-03-09T19:30:00Z","Palacio Vistalegre, Madrid"
-"THE WARNING: Everything's Falling World Tour","2027-03-10T19:30:00Z","Sant Jordi Club, Barcelona"
-"St. Paul and the Broken Bones","2026-11-12T20:00:00Z","Auditorio Roig Arena, Valencia"
-"Steve Hackett","2027-11-02T19:30:00Z","The Music Station Príncipe Pío, Madrid"
-"Steve Hackett","2027-11-04T19:30:00Z","Paral·lel 62, Barcelona"
-"Mon Laferte","2027-01-13T20:00:00Z","Movistar Arena, Madrid"
-"JAKE BUGG - Alamo – Solo Acoustic Tour","2027-04-06T18:30:00Z","Teatro Eslava, Madrid"
-"JAKE BUGG - Alamo – Solo Acoustic Tour","2027-04-07T18:30:00Z","La Paloma, Barcelona"
-"Almost Monday - Thank God It's Almost Monday Tour","2027-02-18T19:30:00Z","Sala Razzmatazz 2, Barcelona"
-"Almost Monday - Thank God It's Almost Monday Tour","2027-02-19T19:30:00Z","Sala Wagon, Madrid"
-"Polyphia: BE NOT AFRAID World Tour","2026-11-22T19:30:00Z","Sala Razzmatazz 1, Barcelona"
-"Polyphia: BE NOT AFRAID World Tour","2026-11-23T19:30:00Z","La Riviera, Madrid"
-"MICO - IN:BETWEEN TOUR","2027-01-18T19:30:00Z","Sala Razzmatazz 1, Barcelona"
-"Dead Poet Society","2027-01-23T19:30:00Z","Sala Wagon, Madrid"
-"Dead Poet Society","2027-01-24T19:30:00Z","Sala Razzmatazz 2, Barcelona"
-"Jack & Jack: SYN/ANTI EUROPE 2026","2026-11-15T19:30:00Z","Independance Club, Madrid"
-"Jack & Jack: SYN/ANTI EUROPE 2026","2026-11-16T19:30:00Z","Sala Razzmatazz 2, Barcelona"
-"ARLO PARKS - DESIRE TOUR","2026-11-10T19:30:00Z","La Riviera, Madrid"
-"ARLO PARKS - DESIRE TOUR","2026-11-13T19:30:00Z","Sala Apolo, Barcelona"
-"THE SHEEPDOGS - Out All Night Tour","2026-12-05T19:30:00Z","La 2 de Apolo, Barcelona"
-"THE SHEEPDOGS - Out All Night Tour","2026-12-06T19:30:00Z","Sala But, Madrid"
-"AMBLE - EUROPE 2027","2027-02-09T19:30:00Z","Sala But, Madrid"
-"AMBLE - EUROPE 2027","2027-02-10T19:30:00Z","Sala Apolo, Barcelona"
-"Colin James","2026-11-10T19:30:00Z","Sala Clamores, Madrid"
-"IBERDROLA MUSIC FESTIVAL VALENCIA - CONCIERTO ESTOPA","2026-11-28T20:15:00Z","Roig Arena, Valencia"
-"LOS 40DANCE","2026-12-19T16:00:00Z","Live Las Ventas, Madrid"
-"Temples, Noites do Porto","2026-11-16T19:00:00Z","Sala Capitol, Santiago de Compostela"
-"COMBICHRIST + XPQ-21","2026-12-04T19:00:00Z","Salamandra Sala 1, L'Hospitalet de Llobregat"
-"COMBICHRIST + XPQ-21","2026-12-05T19:00:00Z","Sala Nazca, Madrid"
-"Michael Schenker Group","2026-11-08T18:00:00Z","Sala Santana 27 - Sala Gold, Bilbao"
-"YENDRY - Como Agua Tour","2027-02-10T19:30:00Z","La 2 de Apolo, Barcelona"
-"YENDRY - Como Agua Tour","2027-02-11T19:30:00Z","Sala Copérnico, Madrid"
-"The Loved Ones","2026-12-01T19:00:00Z","Aclam Club, Barcelona"
-"ELS MEMORABLES presenten BROADWAY–BARCELONA","2026-11-12T19:00:00Z","Aclam Club, Barcelona"
-"Museo Banksy Madrid","2026-11-09T13:00:00Z","Museo Banksy Madrid, Madrid"
-"Museo Banksy Madrid","2026-11-09T14:00:00Z","Museo Banksy Madrid, Madrid"
-"Museo Banksy Madrid","2026-11-09T15:00:00Z","Museo Banksy Madrid, Madrid"
-"Museo Banksy Madrid","2026-11-09T09:00:00Z","Museo Banksy Madrid, Madrid"
-"Museo Banksy Madrid","2026-11-08T12:00:00Z","Museo Banksy Madrid, Madrid"
-"Museo Banksy Madrid","2026-11-08T16:00:00Z","Museo Banksy Madrid, Madrid"
-"Museo Banksy Madrid","2026-11-09T18:00:00Z","Museo Banksy Madrid, Madrid"
-"Museo Banksy Madrid","2026-11-08T17:00:00Z","Museo Banksy Madrid, Madrid"
-"Museo Banksy Madrid","2026-11-09T16:00:00Z","Museo Banksy Madrid, Madrid"
-"Museo Banksy Madrid","2026-11-09T17:00:00Z","Museo Banksy Madrid, Madrid"
-"Museo Banksy Madrid","2026-11-08T13:00:00Z","Museo Banksy Madrid, Madrid"
-"Museo Banksy Madrid","2026-11-08T18:00:00Z","Museo Banksy Madrid, Madrid"
-"Museo Banksy Madrid","2026-11-08T14:00:00Z","Museo Banksy Madrid, Madrid"
-"Museo Banksy Madrid","2026-11-08T15:00:00Z","Museo Banksy Madrid, Madrid"
-"Museo Banksy Madrid","2026-11-09T12:00:00Z","Museo Banksy Madrid, Madrid"
-"Museo Banksy Madrid","2026-11-09T10:00:00Z","Museo Banksy Madrid, Madrid"
-"Museo Banksy Madrid","2026-11-09T11:00:00Z","Museo Banksy Madrid, Madrid"
-"Tablao Flamenco Las Tablas","2026-11-09T18:00:00Z","Tablao Flamenco Las Tablas, Madrid"
-"Tablao Flamenco Las Tablas","2026-11-08T20:30:00Z","Tablao Flamenco Las Tablas, Madrid"
-"Tablao Flamenco Las Tablas","2026-11-08T18:00:00Z","Tablao Flamenco Las Tablas, Madrid"
-"Tablao Flamenco Las Tablas","2026-11-09T20:30:00Z","Tablao Flamenco Las Tablas, Madrid"
-"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA","2026-11-09T08:30:00Z","Tesoro de la Virgen, Granada"
-"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA","2026-11-09T10:00:00Z","Tesoro de la Virgen, Granada"
-"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA","2026-11-09T11:30:00Z","Tesoro de la Virgen, Granada"
-"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA","2026-11-09T09:00:00Z","Tesoro de la Virgen, Granada"
-"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA","2026-11-09T14:00:00Z","Tesoro de la Virgen, Granada"
-"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA","2026-11-09T10:30:00Z","Tesoro de la Virgen, Granada"
-"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA","2026-11-09T15:30:00Z","Tesoro de la Virgen, Granada"
-"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA","2026-11-09T15:00:00Z","Tesoro de la Virgen, Granada"
-"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA","2026-11-09T14:30:00Z","Tesoro de la Virgen, Granada"
-"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA","2026-11-09T11:00:00Z","Tesoro de la Virgen, Granada"
-"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA","2026-11-09T09:30:00Z","Tesoro de la Virgen, Granada"
-"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA","2026-11-09T12:00:00Z","Tesoro de la Virgen, Granada"
-"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA","2026-11-07T15:00:00Z","Tesoro de la Virgen, Granada"
-"Tablao Flamenco 1911: El Tablao Más Antiguo del Mundo","2026-11-08T18:30:00Z","Tablao Flamenco 1911, Madrid"
-"Tablao Flamenco 1911: El Tablao Más Antiguo del Mundo","2026-11-09T18:30:00Z","Tablao Flamenco 1911, Madrid"
-"Tablao Flamenco 1911: El Tablao Más Antiguo del Mundo","2026-11-08T21:30:00Z","Tablao Flamenco 1911, Madrid"
-"Tablao Flamenco 1911: El Tablao Más Antiguo del Mundo","2026-11-08T20:00:00Z","Tablao Flamenco 1911, Madrid"
-"Tablao Flamenco 1911: El Tablao Más Antiguo del Mundo","2026-11-09T21:30:00Z","Tablao Flamenco 1911, Madrid"
-"Tablao Flamenco 1911: El Tablao Más Antiguo del Mundo","2026-11-09T20:00:00Z","Tablao Flamenco 1911, Madrid"
-"DINOLANDIA Y EL BOSQUE ENCANTADO: 2 PARQUES EN UNO","2026-11-09T09:30:00Z","El Bosque Encantado, Madrid"
-"DINOLANDIA Y EL BOSQUE ENCANTADO: 2 PARQUES EN UNO","2026-11-08T09:30:00Z","El Bosque Encantado, Madrid"
-"LLUM I TERRITORI · Una experiència immersiva","2026-11-08T10:00:00Z","21 Audiovisual, Tarragona"
-"WAH Show Madrid: El show más espectacular del mundo","2026-11-08T12:30:00Z","IFEMA - Pabellón 5.1, Madrid"
-"Museo Banksy Madrid","2026-11-10T11:00:00Z","Museo Banksy Madrid, Madrid"
-"Museo Banksy Madrid","2026-11-10T16:00:00Z","Museo Banksy Madrid, Madrid"
-"Museo Banksy Madrid","2026-11-10T13:00:00Z","Museo Banksy Madrid, Madrid"
-"Museo Banksy Madrid","2026-11-10T14:00:00Z","Museo Banksy Madrid, Madrid"
-"Museo Banksy Madrid","2026-11-10T17:00:00Z","Museo Banksy Madrid, Madrid"
-"Museo Banksy Madrid","2026-11-10T18:00:00Z","Museo Banksy Madrid, Madrid"
-"Museo Banksy Madrid","2026-11-10T12:00:00Z","Museo Banksy Madrid, Madrid"
-"Museo Banksy Madrid","2026-11-10T10:00:00Z","Museo Banksy Madrid, Madrid"
-"Museo Banksy Madrid","2026-11-10T15:00:00Z","Museo Banksy Madrid, Madrid"
-"Museo Banksy Madrid","2026-11-10T09:00:00Z","Museo Banksy Madrid, Madrid"
-"Tablao Flamenco Las Tablas","2026-11-10T18:00:00Z","Tablao Flamenco Las Tablas, Madrid"
-"Tablao Flamenco Las Tablas","2026-11-10T20:30:00Z","Tablao Flamenco Las Tablas, Madrid"
-"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA","2026-11-10T11:30:00Z","Tesoro de la Virgen, Granada"
-"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA","2026-11-10T14:30:00Z","Tesoro de la Virgen, Granada"
-"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA","2026-11-10T15:30:00Z","Tesoro de la Virgen, Granada"
-"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA","2026-11-10T10:30:00Z","Tesoro de la Virgen, Granada"
-"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA","2026-11-10T14:00:00Z","Tesoro de la Virgen, Granada"
-"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA","2026-11-10T11:00:00Z","Tesoro de la Virgen, Granada"
-"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA","2026-11-10T15:00:00Z","Tesoro de la Virgen, Granada"
-"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA","2026-11-10T08:30:00Z","Tesoro de la Virgen, Granada"
-"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA","2026-11-10T09:00:00Z","Tesoro de la Virgen, Granada"
-"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA","2026-11-10T09:30:00Z","Tesoro de la Virgen, Granada"
-"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA","2026-11-10T10:00:00Z","Tesoro de la Virgen, Granada"
-"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA","2026-11-06T15:00:00Z","Tesoro de la Virgen, Granada"
-"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA","2026-11-10T12:00:00Z","Tesoro de la Virgen, Granada"
-"Tablao Flamenco 1911: El Tablao Más Antiguo del Mundo","2026-11-10T20:00:00Z","Tablao Flamenco 1911, Madrid"
-"Tablao Flamenco 1911: El Tablao Más Antiguo del Mundo","2026-11-10T18:30:00Z","Tablao Flamenco 1911, Madrid"
-"Tablao Flamenco 1911: El Tablao Más Antiguo del Mundo","2026-11-10T21:30:00Z","Tablao Flamenco 1911, Madrid"
-"DINOLANDIA Y EL BOSQUE ENCANTADO: 2 PARQUES EN UNO","2026-11-10T09:30:00Z","El Bosque Encantado, Madrid"
-"Museo Banksy Madrid","2026-11-11T14:00:00Z","Museo Banksy Madrid, Madrid"
-"Museo Banksy Madrid","2026-11-11T17:00:00Z","Museo Banksy Madrid, Madrid"
-"Museo Banksy Madrid","2026-11-11T09:00:00Z","Museo Banksy Madrid, Madrid"
-"Museo Banksy Madrid","2026-11-11T15:00:00Z","Museo Banksy Madrid, Madrid"
-"Museo Banksy Madrid","2026-11-11T13:00:00Z","Museo Banksy Madrid, Madrid"
-"Museo Banksy Madrid","2026-11-11T10:00:00Z","Museo Banksy Madrid, Madrid"
-"Museo Banksy Madrid","2026-11-11T18:00:00Z","Museo Banksy Madrid, Madrid"
-"Museo Banksy Madrid","2026-11-11T11:00:00Z","Museo Banksy Madrid, Madrid"
-"Museo Banksy Madrid","2026-11-11T16:00:00Z","Museo Banksy Madrid, Madrid"
-"Museo Banksy Madrid","2026-11-11T12:00:00Z","Museo Banksy Madrid, Madrid"
-"Tablao Flamenco Las Tablas","2026-11-11T18:00:00Z","Tablao Flamenco Las Tablas, Madrid"
-"Tablao Flamenco Las Tablas","2026-11-11T20:30:00Z","Tablao Flamenco Las Tablas, Madrid"
-"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA","2026-11-11T08:30:00Z","Tesoro de la Virgen, Granada"
-"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA","2026-11-11T09:00:00Z","Tesoro de la Virgen, Granada"
-"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA","2026-11-11T14:00:00Z","Tesoro de la Virgen, Granada"
-"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA","2026-11-11T14:30:00Z","Tesoro de la Virgen, Granada"
-"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA","2026-11-11T11:30:00Z","Tesoro de la Virgen, Granada"
-"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA","2026-11-11T11:00:00Z","Tesoro de la Virgen, Granada"
-"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA","2026-11-11T10:30:00Z","Tesoro de la Virgen, Granada"
+name,event_date,location,capacity,available_tickets
+Oasis Live '27,2027-08-20 19:00:00,"Allegiant Stadium, Las Vegas, Nevada, United States Of America",1000,1000
+Oasis Live '27,2027-08-21 19:00:00,"Allegiant Stadium, Las Vegas, Nevada, United States Of America",1000,1000
+Oasis Live '27,2027-08-24 19:00:00,"Allegiant Stadium, Las Vegas, Nevada, United States Of America",1000,1000
+P!NK Live At Sphere,2027-09-29 21:00:00,"Sphere, Las Vegas, Nevada, United States Of America",1000,1000
+Oasis Live '27,2027-08-10 19:00:00,"Gillette Stadium, Foxborough, Massachusetts, United States Of America",1000,1000
+Oasis Live '27,2027-08-14 19:00:00,"Gillette Stadium, Foxborough, Massachusetts, United States Of America",1000,1000
+Oasis Live '27,2027-08-13 19:00:00,"Gillette Stadium, Foxborough, Massachusetts, United States Of America",1000,1000
+Eagles Live at Sphere,2026-11-27 20:30:00,"Sphere, Las Vegas, Nevada, United States Of America",1000,1000
+P!NK Live At Sphere,2027-10-09 21:00:00,"Sphere, Las Vegas, Nevada, United States Of America",1000,1000
+P!NK Live At Sphere,2027-10-02 21:00:00,"Sphere, Las Vegas, Nevada, United States Of America",1000,1000
+Eagles Live at Sphere,2026-11-28 20:30:00,"Sphere, Las Vegas, Nevada, United States Of America",1000,1000
+P!NK Live At Sphere,2027-10-06 21:00:00,"Sphere, Las Vegas, Nevada, United States Of America",1000,1000
+P!NK Live At Sphere,2027-10-01 21:00:00,"Sphere, Las Vegas, Nevada, United States Of America",1000,1000
+P!NK Live At Sphere,2027-10-27 21:00:00,"Sphere, Las Vegas, Nevada, United States Of America",1000,1000
+P!NK Live At Sphere,2027-10-30 21:00:00,"Sphere, Las Vegas, Nevada, United States Of America",1000,1000
+P!NK Live At Sphere,2027-11-06 21:00:00,"Sphere, Las Vegas, Nevada, United States Of America",1000,1000
+P!NK Live At Sphere,2027-10-29 21:00:00,"Sphere, Las Vegas, Nevada, United States Of America",1000,1000
+P!NK Live At Sphere,2027-10-08 21:00:00,"Sphere, Las Vegas, Nevada, United States Of America",1000,1000
+Eagles Live at Sphere,2026-12-04 20:30:00,"Sphere, Las Vegas, Nevada, United States Of America",1000,1000
+P!NK Live At Sphere,2027-11-03 21:00:00,"Sphere, Las Vegas, Nevada, United States Of America",1000,1000
+Eagles Live at Sphere,2027-01-23 20:30:00,"Sphere, Las Vegas, Nevada, United States Of America",1000,1000
+Eagles Live at Sphere,2026-12-12 20:30:00,"Sphere, Las Vegas, Nevada, United States Of America",1000,1000
+Eagles Live at Sphere,2027-01-15 20:30:00,"Sphere, Las Vegas, Nevada, United States Of America",1000,1000
+P!NK Live At Sphere,2027-11-05 21:00:00,"Sphere, Las Vegas, Nevada, United States Of America",1000,1000
+Eagles Live at Sphere,2026-12-11 20:30:00,"Sphere, Las Vegas, Nevada, United States Of America",1000,1000
+Eagles Live at Sphere,2026-12-05 20:30:00,"Sphere, Las Vegas, Nevada, United States Of America",1000,1000
+Eagles Live at Sphere,2027-01-16 20:30:00,"Sphere, Las Vegas, Nevada, United States Of America",1000,1000
+Eagles Live at Sphere,2027-01-22 20:30:00,"Sphere, Las Vegas, Nevada, United States Of America",1000,1000
+P!NK Live At Sphere,2028-01-29 21:00:00,"Sphere, Las Vegas, Nevada, United States Of America",1000,1000
+P!NK Live At Sphere,2028-01-19 21:00:00,"Sphere, Las Vegas, Nevada, United States Of America",1000,1000
+Eagles Live at Sphere,2027-01-08 20:30:00,"Sphere, Las Vegas, Nevada, United States Of America",1000,1000
+Eagles Live at Sphere,2027-01-09 20:30:00,"Sphere, Las Vegas, Nevada, United States Of America",1000,1000
+P!NK Live At Sphere,2028-01-26 21:00:00,"Sphere, Las Vegas, Nevada, United States Of America",1000,1000
+P!NK Live At Sphere,2028-01-22 21:00:00,"Sphere, Las Vegas, Nevada, United States Of America",1000,1000
+P!NK Live At Sphere,2028-01-28 21:00:00,"Sphere, Las Vegas, Nevada, United States Of America",1000,1000
+P!NK Live At Sphere,2028-01-21 21:00:00,"Sphere, Las Vegas, Nevada, United States Of America",1000,1000
+Brooklyn Nets v. Phoenix Suns,2027-01-27 19:30:00,"Barclays Center, Brooklyn, New York, United States Of America",1000,1000
+Eagles - Suite Reservation,2026-11-27 20:30:00,"Sphere, Las Vegas, Nevada, United States Of America",1000,1000
+Eagles - Suite Reservation,2026-11-28 20:30:00,"Sphere, Las Vegas, Nevada, United States Of America",1000,1000
+Eagles - Suite Reservation,2026-12-04 20:30:00,"Sphere, Las Vegas, Nevada, United States Of America",1000,1000
+Eagles - Suite Reservation,2026-12-05 20:30:00,"Sphere, Las Vegas, Nevada, United States Of America",1000,1000
+Eagles - Suite Reservation,2026-12-11 20:30:00,"Sphere, Las Vegas, Nevada, United States Of America",1000,1000
+Eagles - Suite Reservation,2026-12-12 20:30:00,"Sphere, Las Vegas, Nevada, United States Of America",1000,1000
+Eagles - Suite Reservation,2027-01-08 20:30:00,"Sphere, Las Vegas, Nevada, United States Of America",1000,1000
+Eagles - Suite Reservation,2027-01-09 20:30:00,"Sphere, Las Vegas, Nevada, United States Of America",1000,1000
+Eagles - Suite Reservation,2027-01-15 20:30:00,"Sphere, Las Vegas, Nevada, United States Of America",1000,1000
+Eagles - Suite Reservation,2027-01-16 20:30:00,"Sphere, Las Vegas, Nevada, United States Of America",1000,1000
+Eagles - Suite Reservation,2027-01-22 20:30:00,"Sphere, Las Vegas, Nevada, United States Of America",1000,1000
+Eagles - Suite Reservation,2027-01-23 20:30:00,"Sphere, Las Vegas, Nevada, United States Of America",1000,1000
+Phoenix Suns vs. Golden State Warriors,2026-12-28 19:00:00,"Mortgage Matchup Center, Phoenix, Arizona, United States Of America",1000,1000
+Atlanta Hawks vs. Phoenix Suns,2027-02-12 19:00:00,"State Farm Arena, Atlanta, Georgia, United States Of America",1000,1000
+Golden State Warriors vs. Phoenix Suns,2027-04-06 20:00:00,"Chase Center, San Francisco, California, United States Of America",1000,1000
+Miami Heat vs. Phoenix Suns,2027-03-08 19:30:00,"Kaseya Center, Miami, Florida, United States Of America",1000,1000
+Suns vs Timberwolves: Sneaker Night,2026-12-12 19:00:00,"Mortgage Matchup Center, Phoenix, Arizona, United States Of America",1000,1000
+Phoenix Suns vs. Brooklyn Nets,2027-03-03 19:00:00,"Mortgage Matchup Center, Phoenix, Arizona, United States Of America",1000,1000
+Phoenix Suns vs. Miami Heat,2027-03-19 19:30:00,"Mortgage Matchup Center, Phoenix, Arizona, United States Of America",1000,1000
+Phoenix Suns vs. Indiana Pacers,2026-12-23 19:00:00,"Mortgage Matchup Center, Phoenix, Arizona, United States Of America",1000,1000
+Phoenix Suns vs. Sacramento Kings,2026-12-02 19:00:00,"Mortgage Matchup Center, Phoenix, Arizona, United States Of America",1000,1000
+Phoenix Suns vs. Atlanta Hawks,2026-12-14 19:00:00,"Mortgage Matchup Center, Phoenix, Arizona, United States Of America",1000,1000
+Phoenix Suns vs. Sacramento Kings,2027-01-02 19:00:00,"Mortgage Matchup Center, Phoenix, Arizona, United States Of America",1000,1000
+Suns vs Timberwolves: El Valle Night,2027-03-05 19:00:00,"Mortgage Matchup Center, Phoenix, Arizona, United States Of America",1000,1000
+Phoenix Suns vs. Memphis Grizzlies,2027-01-20 19:00:00,"Mortgage Matchup Center, Phoenix, Arizona, United States Of America",1000,1000
+Phoenix Suns vs. Utah Jazz,2027-01-22 19:00:00,"Mortgage Matchup Center, Phoenix, Arizona, United States Of America",1000,1000
+Suns vs Jazz: Kids Day,2027-01-24 14:00:00,"Mortgage Matchup Center, Phoenix, Arizona, United States Of America",1000,1000
+Phoenix Suns vs. Oklahoma City Thunder,2027-03-23 20:00:00,"Mortgage Matchup Center, Phoenix, Arizona, United States Of America",1000,1000
+Suns vs Trail Blazers: STEM Night,2027-03-21 14:00:00,"Mortgage Matchup Center, Phoenix, Arizona, United States Of America",1000,1000
+Suns vs Pelicans: Black Excellence Night,2027-02-27 19:00:00,"Mortgage Matchup Center, Phoenix, Arizona, United States Of America",1000,1000
+Phoenix Suns vs. Oklahoma City Thunder,2027-03-24 19:00:00,"Mortgage Matchup Center, Phoenix, Arizona, United States Of America",1000,1000
+Suns vs Grizzlies: Fan Appreciation Night,2027-04-09 19:00:00,"Mortgage Matchup Center, Phoenix, Arizona, United States Of America",1000,1000
+Suns vs. Bucks: Western Night,2027-03-26 19:00:00,"Mortgage Matchup Center, Phoenix, Arizona, United States Of America",1000,1000
+Charlotte Hornets vs. Phoenix Suns,2027-03-13 18:00:00,"Spectrum Center, Charlotte, North Carolina, United States Of America",1000,1000
+Orlando Magic vs. Phoenix Suns,2027-03-09 19:00:00,"Kia Center, Orlando, Florida, United States Of America",1000,1000
+New York Giants vs. San Francisco 49ers,2026-12-06 13:00:00,"MetLife Stadium, East Rutherford, New Jersey, United States Of America",1000,1000
+Las Vegas Raiders vs. Denver Broncos,2026-12-20 13:25:00,"Allegiant Stadium, Las Vegas, Nevada, United States Of America",1000,1000
+San Antonio Spurs vs. Phoenix Suns,2027-03-29 20:30:00,"Frost Bank Center, San Antonio, Texas, United States Of America",1000,1000
+San Antonio Spurs vs. Phoenix Suns,2027-03-31 19:00:00,"Frost Bank Center, San Antonio, Texas, United States Of America",1000,1000
+Las Vegas Raiders vs. Los Angeles Chargers,2026-12-13 13:05:00,"Allegiant Stadium, Las Vegas, Nevada, United States Of America",1000,1000
+New York Knicks vs. Cleveland Cavaliers,2026-11-25 19:30:00,"Madison Square Garden, New York, New York, United States Of America",1000,1000
+Indiana Pacers vs. Phoenix Suns,2027-01-15 19:00:00,"Gainbridge Fieldhouse, Indianapolis, Indiana, United States Of America",1000,1000
+Las Vegas Raiders vs. Tennessee Titans,2026-12-27 13:05:00,"Allegiant Stadium, Las Vegas, Nevada, United States Of America",1000,1000
+New York Knicks vs. Miami Heat,2026-11-27 19:00:00,"Madison Square Garden, New York, New York, United States Of America",1000,1000
+Sacramento Kings vs. Phoenix Suns,2027-02-06 19:00:00,"Golden 1 Center, Sacramento, California, United States Of America",1000,1000
+New York Knicks vs. San Antonio Spurs,2026-12-25 12:00:00,"Madison Square Garden, New York, New York, United States Of America",1000,1000
+Milwaukee Bucks vs. Phoenix Suns,2026-12-18 19:00:00,"Fiserv Forum, Milwaukee, Wisconsin, United States Of America",1000,1000
+New York Knicks vs. Brooklyn Nets,2026-12-27 18:00:00,"Madison Square Garden, New York, New York, United States Of America",1000,1000
+New York Knicks vs. Atlanta Hawks,2026-11-29 18:00:00,"Madison Square Garden, New York, New York, United States Of America",1000,1000
+Monster Jam,2027-01-30 13:00:00,"Capital One Arena, Washington, District of Columbia, United States Of America",1000,1000
+New York Knicks vs. Boston Celtics,2027-03-14 12:00:00,"Madison Square Garden, New York, New York, United States Of America",1000,1000
+Carolina Panthers v Cincinnati Bengals,2026-12-20 13:00:00,"Bank of America Stadium, Charlotte, North Carolina, United States Of America",1000,1000
+New York Knicks vs. Boston Celtics,2027-04-04 19:30:00,"Madison Square Garden, New York, New York, United States Of America",1000,1000
+Carolina Panthers v New Orleans Saints,2026-12-13 13:00:00,"Bank of America Stadium, Charlotte, North Carolina, United States Of America",1000,1000
+New York Knicks vs. Utah Jazz,2026-12-23 19:30:00,"Madison Square Garden, New York, New York, United States Of America",1000,1000
+New York Knicks vs. Philadelphia 76ers,2027-02-27 20:30:00,"Madison Square Garden, New York, New York, United States Of America",1000,1000
+New York Knicks vs. Los Angeles Lakers,2027-01-30 20:30:00,"Madison Square Garden, New York, New York, United States Of America",1000,1000
+Carolina Panthers v Seattle Seahawks,2027-01-03 13:00:00,"Bank of America Stadium, Charlotte, North Carolina, United States Of America",1000,1000
+New York Knicks vs. Minnesota Timberwolves,2027-01-18 17:00:00,"Madison Square Garden, New York, New York, United States Of America",1000,1000
+Potential NBA Cup/Regular Season: New York Knicks v TBD,2026-12-10 20:00:00,"Madison Square Garden, New York, New York, United States Of America",1000,1000
+New York Knicks vs. Golden State Warriors,2027-02-13 20:30:00,"Madison Square Garden, New York, New York, United States Of America",1000,1000
+New York Knicks vs. Dallas Mavericks,2027-01-16 19:30:00,"Madison Square Garden, New York, New York, United States Of America",1000,1000
+Monster Jam,2027-01-30 12:00:00,"Prudential Center, Newark, New Jersey, United States Of America",1000,1000
+Monster Jam,2027-01-31 13:00:00,"Capital One Arena, Washington, District of Columbia, United States Of America",1000,1000
+New York Knicks vs. Miami Heat,2027-01-14 19:30:00,"Madison Square Garden, New York, New York, United States Of America",1000,1000
+Monster Jam,2027-01-30 19:00:00,"Capital One Arena, Washington, District of Columbia, United States Of America",1000,1000
+Monster Jam,2027-01-29 19:00:00,"Prudential Center, Newark, New Jersey, United States Of America",1000,1000
+Monster Jam,2027-01-30 18:00:00,"Prudential Center, Newark, New Jersey, United States Of America",1000,1000
+Memphis Grizzlies vs. Phoenix Suns,2026-12-20 15:00:00,"FedExForum, Memphis, Tennessee, United States Of America",1000,1000
+Monster Jam,2027-01-31 13:00:00,"Prudential Center, Newark, New Jersey, United States Of America",1000,1000
+Monster Jam,2027-01-09 12:00:00,"Bridgestone Arena, Nashville, Tennessee, United States Of America",1000,1000
+Memphis Grizzlies vs. Phoenix Suns,2027-03-15 19:00:00,"FedExForum, Memphis, Tennessee, United States Of America",1000,1000
+New York Knicks vs. Washington Wizards,2027-03-20 13:00:00,"Madison Square Garden, New York, New York, United States Of America",1000,1000
+New York Knicks vs. Houston Rockets,2027-03-24 19:30:00,"Madison Square Garden, New York, New York, United States Of America",1000,1000
+New York Knicks vs. Toronto Raptors,2027-01-20 19:30:00,"Madison Square Garden, New York, New York, United States Of America",1000,1000
+New York Knicks vs. LA Clippers,2027-01-24 19:00:00,"Madison Square Garden, New York, New York, United States Of America",1000,1000
+New York Knicks vs. Oklahoma City Thunder,2027-02-25 19:30:00,"Madison Square Garden, New York, New York, United States Of America",1000,1000
+New York Knicks vs. Toronto Raptors,2027-02-04 19:30:00,"Madison Square Garden, New York, New York, United States Of America",1000,1000
+New York Knicks vs. Charlotte Hornets,2027-02-09 19:30:00,"Madison Square Garden, New York, New York, United States Of America",1000,1000
+New York Knicks vs. Indiana Pacers,2027-04-11 18:00:00,"Madison Square Garden, New York, New York, United States Of America",1000,1000
+New York Giants vs. Cleveland Browns,2026-12-20 13:00:00,"MetLife Stadium, East Rutherford, New Jersey, United States Of America",1000,1000
+New York Knicks vs. Charlotte Hornets,2027-04-01 19:30:00,"Madison Square Garden, New York, New York, United States Of America",1000,1000
+New York Knicks vs. Atlanta Hawks,2027-01-28 19:00:00,"Madison Square Garden, New York, New York, United States Of America",1000,1000
+New York Knicks vs. Phoenix Suns,2027-01-26 19:30:00,"Madison Square Garden, New York, New York, United States Of America",1000,1000
+New York Knicks vs. Detroit Pistons,2027-04-09 19:00:00,"Madison Square Garden, New York, New York, United States Of America",1000,1000
+New York Knicks vs. Milwaukee Bucks,2027-02-28 19:30:00,"Madison Square Garden, New York, New York, United States Of America",1000,1000
+New York Knicks vs. Memphis Grizzlies,2027-03-02 19:30:00,"Madison Square Garden, New York, New York, United States Of America",1000,1000
+Monster Jam,2027-02-06 17:00:00,"Reliant Stadium, Houston, Texas, United States Of America",1000,1000
+New York Knicks vs. Sacramento Kings,2027-03-17 19:30:00,"Madison Square Garden, New York, New York, United States Of America",1000,1000
+Monster Jam,2027-01-09 17:30:00,"Bridgestone Arena, Nashville, Tennessee, United States Of America",1000,1000
+New York Knicks vs. New Orleans Pelicans,2027-03-23 19:30:00,"Madison Square Garden, New York, New York, United States Of America",1000,1000
+Monster Jam,2027-01-10 13:00:00,"Bridgestone Arena, Nashville, Tennessee, United States Of America",1000,1000
+Monster Jam,2027-02-13 17:00:00,"Reliant Stadium, Houston, Texas, United States Of America",1000,1000
+Chicago Bears vs. Green Bay Packers,2026-12-25 12:00:00,"Soldier Field, Chicago, Illinois, United States Of America",1000,1000
+New York Jets v. Denver Broncos,2026-12-13 13:00:00,"MetLife Stadium, East Rutherford, New Jersey, United States Of America",1000,1000
+Monster Jam,2027-02-07 15:00:00,"Reliant Stadium, Houston, Texas, United States Of America",1000,1000
+Las Vegas Raiders vs. Los Angeles Chargers | Official Hotel Packages,2026-12-13 13:05:00,"Allegiant Stadium, Las Vegas, Nevada, United States Of America",1000,1000
+Las Vegas Raiders vs. Denver Broncos | Official Hotel Packages,2026-12-20 13:25:00,"Allegiant Stadium, Las Vegas, Nevada, United States Of America",1000,1000
+Las Vegas Raiders vs. Tennessee Titans | Official Hotel Packages,2026-12-27 13:05:00,"Allegiant Stadium, Las Vegas, Nevada, United States Of America",1000,1000
+Official Las Vegas Raiders Ticket + Hotel Packages,2026-05-15 17:00:00,"Allegiant Stadium, Las Vegas, Nevada, United States Of America",1000,1000
+Monster Jam Freestyle Mania presented by Spin Master,2027-02-13 12:00:00,"Ball Arena, Denver, Colorado, United States Of America",1000,1000
+Los Angeles Rams vs. Green Bay Packers,2026-11-25 17:00:00,"SoFi Stadium, Inglewood, California, United States Of America",1000,1000
+Monster Jam Freestyle Mania presented by Spin Master,2027-02-12 19:00:00,"Ball Arena, Denver, Colorado, United States Of America",1000,1000
+Monster Jam Freestyle Mania presented by Spin Master,2027-02-13 18:00:00,"Ball Arena, Denver, Colorado, United States Of America",1000,1000
+Monster Jam Freestyle Mania presented by Spin Master,2027-02-14 12:00:00,"Ball Arena, Denver, Colorado, United States Of America",1000,1000
+New York Jets v. Minnesota Vikings,2027-01-03 13:00:00,"MetLife Stadium, East Rutherford, New Jersey, United States Of America",1000,1000
+Denver Broncos vs. Buffalo Bills,2026-12-25 14:30:00,"Empower Field At Mile High, Denver, Colorado, United States Of America",1000,1000
+San Francisco 49ers vs. Seattle Seahawks,2026-11-29 13:25:00,"Levi's® Stadium, Santa Clara, California, United States Of America",1000,1000
+New York Rangers vs. Calgary Flames,2026-11-28 19:00:00,"Madison Square Garden, New York, New York, United States Of America",1000,1000
+New York Rangers vs. Boston Bruins,2027-01-16 12:00:00,"Madison Square Garden, New York, New York, United States Of America",1000,1000
+Monster Jam,2027-03-06 13:00:00,"Allstate Arena, Rosemont, Illinois, United States Of America",1000,1000
+New York Knicks vs. Denver Nuggets,2027-01-11 19:00:00,"Madison Square Garden, New York, New York, United States Of America",1000,1000
+Monster Jam,2027-03-06 19:00:00,"Allstate Arena, Rosemont, Illinois, United States Of America",1000,1000
+Monster Jam,2027-03-07 13:00:00,"Allstate Arena, Rosemont, Illinois, United States Of America",1000,1000
+Monster Jam,2027-03-05 19:00:00,"Allstate Arena, Rosemont, Illinois, United States Of America",1000,1000
+New York Rangers vs. San Jose Sharks,2026-12-03 19:00:00,"Madison Square Garden, New York, New York, United States Of America",1000,1000
+New York Rangers vs. Detroit Red Wings,2026-12-29 19:00:00,"Madison Square Garden, New York, New York, United States Of America",1000,1000
+New York Rangers vs. New Jersey Devils,2026-12-07 19:00:00,"Madison Square Garden, New York, New York, United States Of America",1000,1000
+New York Rangers vs. Colorado Avalanche,2026-12-05 19:00:00,"Madison Square Garden, New York, New York, United States Of America",1000,1000
+Monster Jam,2027-03-07 18:30:00,"Allstate Arena, Rosemont, Illinois, United States Of America",1000,1000
+Detroit Lions vs. Chicago Bears,2026-11-26 13:00:00,"Ford Field, Detroit, Michigan, United States Of America",1000,1000
+New York Rangers vs. New Jersey Devils,2026-12-22 19:00:00,"Madison Square Garden, New York, New York, United States Of America",1000,1000
+Pittsburgh Steelers vs. Denver Broncos,2026-11-27 15:00:00,"Acrisure Stadium, Pittsburgh, Pennsylvania, United States Of America",1000,1000
+Monster Jam,2027-04-17 13:00:00,"Lincoln Financial Field, Philadelphia, Pennsylvania, United States Of America",1000,1000
+Minnesota Timberwolves vs. Phoenix Suns,2026-12-21 19:00:00,"Target Center, Minneapolis, Minnesota, United States Of America",1000,1000
+New York Rangers vs. Nashville Predators,2026-12-18 19:00:00,"Madison Square Garden, New York, New York, United States Of America",1000,1000
+New York Rangers vs. Carolina Hurricanes,2026-11-30 19:00:00,"Madison Square Garden, New York, New York, United States Of America",1000,1000
+New York Rangers vs. Columbus Blue Jackets,2026-12-13 18:00:00,"Madison Square Garden, New York, New York, United States Of America",1000,1000
+New York Rangers vs. Boston Bruins,2027-03-03 19:00:00,"Madison Square Garden, New York, New York, United States Of America",1000,1000
+Monster Jam,2027-02-13 12:00:00,"PPG Paints Arena, Pittsburgh, Pennsylvania, United States Of America",1000,1000
+New York Rangers vs. Columbus Blue Jackets,2027-01-03 18:00:00,"Madison Square Garden, New York, New York, United States Of America",1000,1000
+New York Rangers vs. Chicago Blackhawks,2027-01-07 19:00:00,"Madison Square Garden, New York, New York, United States Of America",1000,1000
+Monster Jam,2027-02-13 18:00:00,"PPG Paints Arena, Pittsburgh, Pennsylvania, United States Of America",1000,1000
+Monster Jam,2027-01-16 12:00:00,"First Horizon Coliseum, Greensboro, North Carolina, United States Of America",1000,1000
+Monster Jam,2027-02-12 19:00:00,"PPG Paints Arena, Pittsburgh, Pennsylvania, United States Of America",1000,1000
+Monster Jam,2027-02-14 12:00:00,"PPG Paints Arena, Pittsburgh, Pennsylvania, United States Of America",1000,1000
+New York Rangers vs. Washington Capitals,2027-03-21 20:00:00,"Madison Square Garden, New York, New York, United States Of America",1000,1000
+New York Rangers vs. Dallas Stars,2027-01-17 18:00:00,"Madison Square Garden, New York, New York, United States Of America",1000,1000
+New York Rangers vs. Washington Capitals,2027-02-26 19:00:00,"Madison Square Garden, New York, New York, United States Of America",1000,1000
+Monster Jam Freestyle Mania presented by Spin Master,2027-03-06 12:00:00,"Moda Center, Portland, Oregon, United States Of America",1000,1000
+New York Rangers vs. Buffalo Sabres,2027-02-15 18:00:00,"Madison Square Garden, New York, New York, United States Of America",1000,1000
+New York Rangers vs. Pittsburgh Penguins,2027-03-20 20:00:00,"Madison Square Garden, New York, New York, United States Of America",1000,1000
+New York Rangers vs. Philadelphia Flyers,2027-01-19 19:00:00,"Madison Square Garden, New York, New York, United States Of America",1000,1000
+New York Rangers vs. Seattle Kraken,2027-01-25 19:00:00,"Madison Square Garden, New York, New York, United States Of America",1000,1000
+New York Rangers vs. Minnesota Wild,2027-03-29 19:00:00,"Madison Square Garden, New York, New York, United States Of America",1000,1000
+New York Rangers vs. Florida Panthers,2027-04-03 12:30:00,"Madison Square Garden, New York, New York, United States Of America",1000,1000
+New York Rangers vs. Toronto Maple Leafs,2027-03-18 19:00:00,"Madison Square Garden, New York, New York, United States Of America",1000,1000
+New York Rangers vs. Toronto Maple Leafs,2027-04-10 19:00:00,"Madison Square Garden, New York, New York, United States Of America",1000,1000
+New York Rangers vs. Vegas Golden Knights,2027-03-07 19:00:00,"Madison Square Garden, New York, New York, United States Of America",1000,1000
+New York Rangers vs. Florida Panthers,2027-01-27 19:30:00,"Madison Square Garden, New York, New York, United States Of America",1000,1000
+New York Rangers vs. Winnipeg Jets,2027-02-03 19:30:00,"Madison Square Garden, New York, New York, United States Of America",1000,1000
+New York Rangers vs. Pittsburgh Penguins,2027-04-06 19:00:00,"Madison Square Garden, New York, New York, United States Of America",1000,1000
+New York Rangers vs. Ottawa Senators,2027-03-16 19:00:00,"Madison Square Garden, New York, New York, United States Of America",1000,1000
+Monster Jam Freestyle Mania presented by Spin Master,2027-03-06 18:00:00,"Moda Center, Portland, Oregon, United States Of America",1000,1000
+Monster Jam,2027-01-17 12:00:00,"First Horizon Coliseum, Greensboro, North Carolina, United States Of America",1000,1000
+Monster Jam,2027-01-16 18:00:00,"First Horizon Coliseum, Greensboro, North Carolina, United States Of America",1000,1000
+Monster Jam Freestyle Mania presented by Spin Master,2027-03-07 12:00:00,"Moda Center, Portland, Oregon, United States Of America",1000,1000
+Monster Jam Freestyle Mania presented by Spin Master,2027-03-05 19:00:00,"Moda Center, Portland, Oregon, United States Of America",1000,1000
+Monster Jam,2027-01-30 12:00:00,"UBS Arena, Belmont Park, New York, United States Of America",1000,1000
+NY Rangers vs Calgary Flames Premium Seating,2026-11-28 19:00:00,"Madison Square Garden, New York, New York, United States Of America",1000,1000
+NY Rangers vs Columbus Blue Jackets Premium Seating,2026-12-13 18:00:00,"Madison Square Garden, New York, New York, United States Of America",1000,1000
+NY Rangers vs Nashville Predators Premium Seating,2026-12-18 19:00:00,"Madison Square Garden, New York, New York, United States Of America",1000,1000
+NY Rangers vs New Jersey Devils Premium Seating,2026-12-22 19:00:00,"Madison Square Garden, New York, New York, United States Of America",1000,1000
+Oasis Live '27 | Ticket + Hotel Packages,2027-07-10 20:30:00,"Estadi Olímpic Lluis Companys, Barcelona, Barcelona, Spain",1000,1000
+Oasis Live '27,2027-07-10 20:30:00,"Estadi Olímpic Lluis Companys, Barcelona, Barcelona, Spain",1000,1000
+Oasis Live '27 | Ticket + Hotel Packages,2027-07-11 20:30:00,"Estadi Olímpic Lluis Companys, Barcelona, Barcelona, Spain",1000,1000
+Oasis Live '27,2027-07-11 20:30:00,"Estadi Olímpic Lluis Companys, Barcelona, Barcelona, Spain",1000,1000
+U2: The Greatest Show On Earth World Tour,2027-05-13 20:30:00,"Estadi Olímpic Lluis Companys, Barcelona, Barcelona, Spain",1000,1000
+U2: The Greatest Show On Earth World Tour,2027-05-15 20:30:00,"Estadi Olímpic Lluis Companys, Barcelona, Barcelona, Spain",1000,1000
+U2: The Greatest Show On Earth World Tour,2027-05-17 20:30:00,"Estadi Olímpic Lluis Companys, Barcelona, Barcelona, Spain",1000,1000
+U2: The Greatest Show On Earth World Tour,2027-05-22 20:30:00,"Estadio La Cartuja de Sevilla, Sevilla, Seville, Spain",1000,1000
+U2: The Greatest Show On Earth World Tour,2027-05-24 20:30:00,"Estadio La Cartuja de Sevilla, Sevilla, Seville, Spain",1000,1000
+Olivia Rodrigo: The Unraveled Tour,2027-05-01 20:15:00,"Palau Sant Jordi, Barcelona, Barcelona, Spain",1000,1000
+Olivia Rodrigo: The Unraveled Tour,2027-05-02 20:15:00,"Palau Sant Jordi, Barcelona, Barcelona, Spain",1000,1000
+Olivia Rodrigo: The Unraveled Tour,2027-05-05 20:15:00,"Palau Sant Jordi, Barcelona, Barcelona, Spain",1000,1000
+Olivia Rodrigo: The Unraveled Tour,2027-05-06 20:15:00,"Palau Sant Jordi, Barcelona, Barcelona, Spain",1000,1000
+Gracie Abrams: The Look at My Life Tour,2027-05-27 21:00:00,"Palau Sant Jordi, Barcelona, Barcelona, Spain",1000,1000
+Gracie Abrams: The Look at My Life Tour,2027-05-28 21:00:00,"Palau Sant Jordi, Barcelona, Barcelona, Spain",1000,1000
+"Harry Styles: Together, Together",2027-07-30 20:45:00,"Estadio Riyadh Air Metropolitano, Madrid, Madrid, Spain",1000,1000
+"Harry Styles: Together, Together",2027-07-31 20:45:00,"Estadio Riyadh Air Metropolitano, Madrid, Madrid, Spain",1000,1000
+"Harry Styles: Together, Together",2027-08-02 20:45:00,"Estadio Riyadh Air Metropolitano, Madrid, Madrid, Spain",1000,1000
+Noah Kahan: Icónica Occident Sevilla Fest,2027-07-07 22:00:00,"Plaza de España, Sevilla, Seville, Spain",1000,1000
+aespa LIVE TOUR – SYNK : COMPLæXITY – in BARCELONA,2027-01-31 20:00:00,"Palau Sant Jordi, Barcelona, Barcelona, Spain",1000,1000
+Fall Out Boy: Twilight of the Punks,2027-05-23 20:30:00,"Movistar Arena, Madrid, Madrid, Spain",1000,1000
+MORGAN JAY: la dolce vita tour,2027-05-17 20:30:00,"Teatro Lope de Vega, Madrid, Madrid, Spain",1000,1000
+Thirty Seconds to Mars Presents A Beautiful Lie vs This Is War | VIP,2027-04-08 20:30:00,"Movistar Arena, Madrid, Madrid, Spain",1000,1000
+Thirty Seconds to Mars Presents A Beautiful Lie vs This Is War,2027-04-08 20:30:00,"Movistar Arena, Madrid, Madrid, Spain",1000,1000
+Thirty Seconds to Mars Presents A Beautiful Lie vs This Is War,2027-04-09 20:30:00,"Roig Arena, Valencia, Valencia, Spain",1000,1000
+Thirty Seconds to Mars Presents A Beautiful Lie vs This Is War | VIP,2027-04-09 20:30:00,"Roig Arena, Valencia, Valencia, Spain",1000,1000
+Queens Of The Stone Age - Perfecth World Tour,2027-06-21 20:30:00,"Roig Arena, Valencia, Valencia, Spain",1000,1000
+Camilo,2027-06-19 21:00:00,"Palau Sant Jordi, Barcelona, Barcelona, Spain",1000,1000
+Camilo,2027-06-27 21:30:00,"Plaza de Toros de Granada, Granada, Granada, Spain",1000,1000
+Camilo,2027-07-03 21:00:00,"Roig Arena, Valencia, Valencia, Spain",1000,1000
+Camilo,2027-07-07 21:00:00,"Movistar Arena, Madrid, Madrid, Spain",1000,1000
+Camilo,2027-07-08 21:00:00,"Movistar Arena, Madrid, Madrid, Spain",1000,1000
+KAROL G - VIAJANDO POR EL MUNDO TROPITOUR,2027-06-03 20:00:00,"Estadi Olímpic Lluis Companys, Barcelona, Barcelona, Spain",1000,1000
+KAROL G - VIAJANDO POR EL MUNDO TROPITOUR,2027-06-04 20:00:00,"Estadi Olímpic Lluis Companys, Barcelona, Barcelona, Spain",1000,1000
+KAROL G - VIAJANDO POR EL MUNDO TROPITOUR,2027-06-11 20:00:00,"Estadio La Cartuja de Sevilla, Sevilla, Seville, Spain",1000,1000
+KAROL G - VIAJANDO POR EL MUNDO TROPITOUR,2027-06-12 20:00:00,"Estadio La Cartuja de Sevilla, Sevilla, Seville, Spain",1000,1000
+KAROL G - VIAJANDO POR EL MUNDO TROPITOUR,2027-06-13 20:00:00,"Estadio La Cartuja de Sevilla, Sevilla, Seville, Spain",1000,1000
+KAROL G - VIAJANDO POR EL MUNDO TROPITOUR,2027-06-24 20:00:00,"Estadio Riyadh Air Metropolitano, Madrid, Madrid, Spain",1000,1000
+KAROL G - VIAJANDO POR EL MUNDO TROPITOUR,2027-06-25 20:00:00,"Estadio Riyadh Air Metropolitano, Madrid, Madrid, Spain",1000,1000
+KAROL G - VIAJANDO POR EL MUNDO TROPITOUR,2027-06-26 20:00:00,"Estadio Riyadh Air Metropolitano, Madrid, Madrid, Spain",1000,1000
+KAROL G - VIAJANDO POR EL MUNDO TROPITOUR,2027-06-27 20:00:00,"Estadio Riyadh Air Metropolitano, Madrid, Madrid, Spain",1000,1000
+Jay Wheeler,2026-12-07 20:30:00,"Palacio de Dep. Martín Carpena, Málaga, Málaga, Spain",1000,1000
+Jay Wheeler,2026-12-08 20:30:00,"Roig Arena, Valencia, Valencia, Spain",1000,1000
+Jay Wheeler,2026-12-10 20:30:00,"Bilbao Arena Miribilla, Bilbao, Biscay, Spain",1000,1000
+Jay Wheeler,2026-12-13 20:30:00,"Movistar Arena, Madrid, Madrid, Spain",1000,1000
+Jay Wheeler,2026-12-19 20:30:00,"Palau Sant Jordi, Barcelona, Barcelona, Spain",1000,1000
+Muse - The Wow! Signal Europa Tour,2027-01-19 21:00:00,"Movistar Arena, Madrid, Madrid, Spain",1000,1000
+Muse - The Wow! Signal Europa Tour,2027-01-20 21:00:00,"Movistar Arena, Madrid, Madrid, Spain",1000,1000
+Muse - The Wow! Signal Europa Tour,2027-01-23 21:00:00,"Roig Arena, Valencia, Valencia, Spain",1000,1000
+Muse - The Wow! Signal Europa Tour,2027-01-24 21:00:00,"Roig Arena, Valencia, Valencia, Spain",1000,1000
+KALEO - Way Down We Go Tour,2027-03-14 20:30:00,"Live Las Ventas, Madrid, Madrid, Spain",1000,1000
+KALEO - Way Down We Go Tour,2027-03-15 20:30:00,"Sala Razzmatazz 1, Barcelona, Barcelona, Spain",1000,1000
+Squeeze,2027-03-14 21:00:00,"Auditorio Roig Arena, Valencia, Valencia, Spain",1000,1000
+Palaye Royale -The Amsterdamage World Tour '27,2027-04-05 20:30:00,"La Riviera, Madrid, Madrid, Spain",1000,1000
+Hombres G - Los Mejores Años de nuestra vida | VIP Packages,2026-11-28 21:00:00,"Navarra Arena, Pamplona/Iruña, Navarre, Spain",1000,1000
+Hombres G - Los Mejores Años de nuestra vida,2026-11-28 21:00:00,"Navarra Arena, Pamplona/Iruña, Navarre, Spain",1000,1000
+Hombres G - Los Mejores Años de nuestra vida,2026-12-05 21:00:00,"Coliseum, A Coruña, La Corunna, Spain",1000,1000
+Hombres G - Los Mejores Años de nuestra vida | VIP Packages,2026-12-05 21:00:00,"Coliseum, A Coruña, La Corunna, Spain",1000,1000
+Hombres G - Los Mejores Años de nuestra vida | VIP Packages,2026-12-11 21:00:00,"Movistar Arena, Madrid, Madrid, Spain",1000,1000
+Hombres G - Los Mejores Años de nuestra vida,2026-12-11 21:00:00,"Movistar Arena, Madrid, Madrid, Spain",1000,1000
+Hombres G - Los Mejores Años de nuestra vida | VIP Packages,2026-12-12 21:00:00,"Movistar Arena, Madrid, Madrid, Spain",1000,1000
+Hombres G - Los Mejores Años de nuestra vida,2026-12-12 21:00:00,"Movistar Arena, Madrid, Madrid, Spain",1000,1000
+Stray Kids World Tour [RUN IT BARCELONA],2027-07-24 19:30:00,"Estadi Olímpic Lluis Companys, Barcelona, Barcelona, Spain",1000,1000
+Ricky Gervais - Legend,2027-02-27 19:30:00,"Olimpic Arena Badalona, Badalona, Barcelona, Spain",1000,1000
+Chase Matthew,2027-03-07 20:30:00,"Sala Mon Live, Madrid, Madrid, Spain",1000,1000
+Chase Matthew,2027-03-08 20:30:00,"La 2 de Apolo, Barcelona, Barcelona, Spain",1000,1000
+HATSUNE MIKU - MIKU EXPO 2026 EUROPE,2026-11-24 20:30:00,"Palacio Vistalegre, Madrid, Madrid, Spain",1000,1000
+HATSUNE MIKU - MIKU EXPO 2026 EUROPE | VIP Packages,2026-11-25 20:30:00,"Palacio Vistalegre, Madrid, Madrid, Spain",1000,1000
+HATSUNE MIKU - MIKU EXPO 2026 EUROPE | VIP Packages,2026-11-24 20:30:00,"Palacio Vistalegre, Madrid, Madrid, Spain",1000,1000
+HATSUNE MIKU - MIKU EXPO 2026 EUROPE,2026-11-25 20:30:00,"Palacio Vistalegre, Madrid, Madrid, Spain",1000,1000
+THE WARNING: Everything's Falling World Tour,2027-03-09 20:30:00,"Palacio Vistalegre, Madrid, Madrid, Spain",1000,1000
+THE WARNING: Everything's Falling World Tour,2027-03-10 20:30:00,"Sant Jordi Club, Barcelona, Barcelona, Spain",1000,1000
+Steve Hackett,2027-11-02 20:30:00,"The Music Station Príncipe Pío, Madrid, Madrid, Spain",1000,1000
+Steve Hackett,2027-11-04 20:30:00,"Paral·lel 62, Barcelona, Barcelona, Spain",1000,1000
+Mon Laferte,2027-01-13 21:00:00,"Movistar Arena, Madrid, Madrid, Spain",1000,1000
+JAKE BUGG - Alamo – Solo Acoustic Tour,2027-04-06 20:30:00,"Teatro Eslava, Madrid, Madrid, Spain",1000,1000
+JAKE BUGG - Alamo – Solo Acoustic Tour,2027-04-07 20:30:00,"La Paloma, Barcelona, Barcelona, Spain",1000,1000
+Almost Monday - Thank God It's Almost Monday Tour,2027-02-18 20:30:00,"Sala Razzmatazz 2, Barcelona, Barcelona, Spain",1000,1000
+Almost Monday - Thank God It's Almost Monday Tour,2027-02-19 20:30:00,"Sala Wagon, Madrid, Madrid, Spain",1000,1000
+MICO - IN:BETWEEN TOUR,2027-01-18 20:30:00,"Sala Razzmatazz 1, Barcelona, Barcelona, Spain",1000,1000
+Dead Poet Society,2027-01-23 20:30:00,"Sala Wagon, Madrid, Madrid, Spain",1000,1000
+Dead Poet Society,2027-01-24 20:30:00,"Sala Razzmatazz 2, Barcelona, Barcelona, Spain",1000,1000
+THE SHEEPDOGS - Out All Night Tour,2026-12-05 20:30:00,"La 2 de Apolo, Barcelona, Barcelona, Spain",1000,1000
+THE SHEEPDOGS - Out All Night Tour,2026-12-06 20:30:00,"Sala But, Madrid, Madrid, Spain",1000,1000
+AMBLE - EUROPE 2027,2027-02-09 20:30:00,"Sala But, Madrid, Madrid, Spain",1000,1000
+AMBLE - EUROPE 2027,2027-02-10 20:30:00,"Sala Apolo, Barcelona, Barcelona, Spain",1000,1000
+Los Fabulosos Cadillacs,2026-11-29 20:30:00,"Live Las Ventas, Madrid, Madrid, Spain",1000,1000
+IBERDROLA MUSIC FESTIVAL VALENCIA - CONCIERTO ESTOPA,2026-11-28 21:15:00,"Roig Arena, Valencia, Valencia, Spain",1000,1000
+LOS 40DANCE,2026-12-19 17:00:00,"Live Las Ventas, Madrid, Madrid, Spain",1000,1000
+COMBICHRIST + XPQ-21,2026-12-04 20:00:00,"Salamandra Sala 1, L'Hospitalet de Llobregat, Barcelona, Spain",1000,1000
+COMBICHRIST + XPQ-21,2026-12-05 20:00:00,"Sala Nazca, Madrid, Madrid, Spain",1000,1000
+YENDRY - Como Agua Tour,2027-02-10 20:30:00,"La 2 de Apolo, Barcelona, Barcelona, Spain",1000,1000
+YENDRY - Como Agua Tour,2027-02-11 20:30:00,"Sala Copérnico, Madrid, Madrid, Spain",1000,1000
+The Loved Ones,2026-12-01 20:00:00,"Aclam Club, Barcelona, Barcelona, Spain",1000,1000
+Larkin Poe,2027-05-07 20:30:00,"Paral·lel 62, Barcelona, Barcelona, Spain",1000,1000
+Wisin,2027-03-04 21:00:00,"Sant Jordi Club, Barcelona, Barcelona, Spain",1000,1000
+Wisin,2027-03-06 21:00:00,"Movistar Arena, Madrid, Madrid, Spain",1000,1000
+Tablao Flamenco Las Tablas,2026-11-24 19:00:00,"Tablao Flamenco Las Tablas, Madrid, Madrid, Spain",1000,1000
+Tablao Flamenco Las Tablas,2026-11-25 21:30:00,"Tablao Flamenco Las Tablas, Madrid, Madrid, Spain",1000,1000
+Tablao Flamenco Las Tablas,2026-11-24 21:30:00,"Tablao Flamenco Las Tablas, Madrid, Madrid, Spain",1000,1000
+Tablao Flamenco Las Tablas,2026-11-25 19:00:00,"Tablao Flamenco Las Tablas, Madrid, Madrid, Spain",1000,1000
+"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA",2026-11-25 11:00:00,"Tesoro de la Virgen, Granada, Granada, Spain",1000,1000
+"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA",2026-11-25 11:30:00,"Tesoro de la Virgen, Granada, Granada, Spain",1000,1000
+"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA",2026-11-25 12:00:00,"Tesoro de la Virgen, Granada, Granada, Spain",1000,1000
+"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA",2026-11-25 09:30:00,"Tesoro de la Virgen, Granada, Granada, Spain",1000,1000
+"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA",2026-11-24 11:30:00,"Tesoro de la Virgen, Granada, Granada, Spain",1000,1000
+"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA",2026-11-24 15:00:00,"Tesoro de la Virgen, Granada, Granada, Spain",1000,1000
+"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA",2026-11-25 15:00:00,"Tesoro de la Virgen, Granada, Granada, Spain",1000,1000
+"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA",2026-11-24 16:30:00,"Tesoro de la Virgen, Granada, Granada, Spain",1000,1000
+"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA",2026-11-24 15:30:00,"Tesoro de la Virgen, Granada, Granada, Spain",1000,1000
+"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA",2026-11-25 12:30:00,"Tesoro de la Virgen, Granada, Granada, Spain",1000,1000
+"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA",2026-11-25 13:00:00,"Tesoro de la Virgen, Granada, Granada, Spain",1000,1000
+"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA",2026-11-24 12:00:00,"Tesoro de la Virgen, Granada, Granada, Spain",1000,1000
+"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA",2026-11-24 10:30:00,"Tesoro de la Virgen, Granada, Granada, Spain",1000,1000
+"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA",2026-11-24 16:00:00,"Tesoro de la Virgen, Granada, Granada, Spain",1000,1000
+"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA",2026-11-24 10:00:00,"Tesoro de la Virgen, Granada, Granada, Spain",1000,1000
+"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA",2026-11-24 09:30:00,"Tesoro de la Virgen, Granada, Granada, Spain",1000,1000
+"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA",2026-11-24 11:00:00,"Tesoro de la Virgen, Granada, Granada, Spain",1000,1000
+"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA",2026-11-24 12:30:00,"Tesoro de la Virgen, Granada, Granada, Spain",1000,1000
+"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA",2026-11-23 16:00:00,"Tesoro de la Virgen, Granada, Granada, Spain",1000,1000
+"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA",2026-11-24 13:00:00,"Tesoro de la Virgen, Granada, Granada, Spain",1000,1000
+"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA",2026-11-25 10:30:00,"Tesoro de la Virgen, Granada, Granada, Spain",1000,1000
+"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA",2026-11-25 10:00:00,"Tesoro de la Virgen, Granada, Granada, Spain",1000,1000
+"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA",2026-11-25 15:30:00,"Tesoro de la Virgen, Granada, Granada, Spain",1000,1000
+"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA",2026-11-25 16:30:00,"Tesoro de la Virgen, Granada, Granada, Spain",1000,1000
+"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA",2026-11-25 16:00:00,"Tesoro de la Virgen, Granada, Granada, Spain",1000,1000
+Tablao Flamenco 1911: El Tablao Más Antiguo del Mundo,2026-11-24 19:30:00,"Tablao Flamenco 1911, Madrid, Madrid, Spain",1000,1000
+Tablao Flamenco 1911: El Tablao Más Antiguo del Mundo,2026-11-25 19:30:00,"Tablao Flamenco 1911, Madrid, Madrid, Spain",1000,1000
+Tablao Flamenco 1911: El Tablao Más Antiguo del Mundo,2026-11-24 22:30:00,"Tablao Flamenco 1911, Madrid, Madrid, Spain",1000,1000
+Tablao Flamenco 1911: El Tablao Más Antiguo del Mundo,2026-11-24 21:00:00,"Tablao Flamenco 1911, Madrid, Madrid, Spain",1000,1000
+Tablao Flamenco 1911: El Tablao Más Antiguo del Mundo,2026-11-25 22:30:00,"Tablao Flamenco 1911, Madrid, Madrid, Spain",1000,1000
+Tablao Flamenco 1911: El Tablao Más Antiguo del Mundo,2026-11-25 21:00:00,"Tablao Flamenco 1911, Madrid, Madrid, Spain",1000,1000
+DINOLANDIA Y EL BOSQUE ENCANTADO: 2 PARQUES EN UNO,2026-11-25 10:30:00,"El Bosque Encantado, Madrid, Madrid, Spain",1000,1000
+DINOLANDIA Y EL BOSQUE ENCANTADO: 2 PARQUES EN UNO,2026-11-24 10:30:00,"El Bosque Encantado, Madrid, Madrid, Spain",1000,1000
+LLUM I TERRITORI · Una experiència immersiva,2026-11-25 11:00:00,"21 Audiovisual, Tarragona, Tarragona, Spain",1000,1000
+LLUM I TERRITORI · Una experiència immersiva,2026-11-25 18:30:00,"21 Audiovisual, Tarragona, Tarragona, Spain",1000,1000
+Kingfishr - Europe 2026,2026-11-24 20:30:00,"Sala Apolo, Barcelona, Barcelona, Spain",1000,1000
+Kingfishr - Europe 2026,2026-11-25 20:30:00,"Sala Wagon, Madrid, Madrid, Spain",1000,1000
+Tablao Flamenco Las Tablas,2026-11-26 19:00:00,"Tablao Flamenco Las Tablas, Madrid, Madrid, Spain",1000,1000
+Tablao Flamenco Las Tablas,2026-11-26 21:30:00,"Tablao Flamenco Las Tablas, Madrid, Madrid, Spain",1000,1000
+"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA",2026-11-26 13:00:00,"Tesoro de la Virgen, Granada, Granada, Spain",1000,1000
+"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA",2026-11-26 15:00:00,"Tesoro de la Virgen, Granada, Granada, Spain",1000,1000
+"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA",2026-11-26 11:30:00,"Tesoro de la Virgen, Granada, Granada, Spain",1000,1000
+"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA",2026-11-26 10:00:00,"Tesoro de la Virgen, Granada, Granada, Spain",1000,1000
+"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA",2026-11-26 10:30:00,"Tesoro de la Virgen, Granada, Granada, Spain",1000,1000
+"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA",2026-11-26 16:30:00,"Tesoro de la Virgen, Granada, Granada, Spain",1000,1000
+"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA",2026-11-26 12:00:00,"Tesoro de la Virgen, Granada, Granada, Spain",1000,1000
+"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA",2026-11-26 15:30:00,"Tesoro de la Virgen, Granada, Granada, Spain",1000,1000
+"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA",2026-11-26 12:30:00,"Tesoro de la Virgen, Granada, Granada, Spain",1000,1000
+"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA",2026-11-26 09:30:00,"Tesoro de la Virgen, Granada, Granada, Spain",1000,1000
+"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA",2026-11-26 11:00:00,"Tesoro de la Virgen, Granada, Granada, Spain",1000,1000
+"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA",2026-11-26 16:00:00,"Tesoro de la Virgen, Granada, Granada, Spain",1000,1000
+Tablao Flamenco 1911: El Tablao Más Antiguo del Mundo,2026-11-26 21:00:00,"Tablao Flamenco 1911, Madrid, Madrid, Spain",1000,1000
+Tablao Flamenco 1911: El Tablao Más Antiguo del Mundo,2026-11-26 19:30:00,"Tablao Flamenco 1911, Madrid, Madrid, Spain",1000,1000
+Tablao Flamenco 1911: El Tablao Más Antiguo del Mundo,2026-11-26 22:30:00,"Tablao Flamenco 1911, Madrid, Madrid, Spain",1000,1000
+DINOLANDIA Y EL BOSQUE ENCANTADO: 2 PARQUES EN UNO,2026-11-26 10:30:00,"El Bosque Encantado, Madrid, Madrid, Spain",1000,1000
+Haylen,2026-11-26 20:00:00,"Aclam Club, Barcelona, Barcelona, Spain",1000,1000
+Festa Presentació Vida Festival 2027: Cervatana,2026-11-26 19:30:00,"Antiga Fàbrica Estrella Damm, Barcelona, Barcelona, Spain",1000,1000
+Tablao Flamenco Las Tablas,2026-11-27 21:30:00,"Tablao Flamenco Las Tablas, Madrid, Madrid, Spain",1000,1000
+Tablao Flamenco Las Tablas,2026-11-27 19:00:00,"Tablao Flamenco Las Tablas, Madrid, Madrid, Spain",1000,1000
+"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA",2026-11-27 09:30:00,"Tesoro de la Virgen, Granada, Granada, Spain",1000,1000
+"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA",2026-11-27 11:00:00,"Tesoro de la Virgen, Granada, Granada, Spain",1000,1000
+"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA",2026-11-27 12:30:00,"Tesoro de la Virgen, Granada, Granada, Spain",1000,1000
+"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA",2026-11-27 10:00:00,"Tesoro de la Virgen, Granada, Granada, Spain",1000,1000
+"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA",2026-11-27 15:00:00,"Tesoro de la Virgen, Granada, Granada, Spain",1000,1000
+"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA",2026-11-27 11:30:00,"Tesoro de la Virgen, Granada, Granada, Spain",1000,1000
+"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA",2026-11-27 16:30:00,"Tesoro de la Virgen, Granada, Granada, Spain",1000,1000
+"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA",2026-11-27 16:00:00,"Tesoro de la Virgen, Granada, Granada, Spain",1000,1000
+"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA",2026-11-27 15:30:00,"Tesoro de la Virgen, Granada, Granada, Spain",1000,1000
+"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA",2026-11-27 12:00:00,"Tesoro de la Virgen, Granada, Granada, Spain",1000,1000
+"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA",2026-11-27 10:30:00,"Tesoro de la Virgen, Granada, Granada, Spain",1000,1000
+"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA",2026-11-27 13:00:00,"Tesoro de la Virgen, Granada, Granada, Spain",1000,1000
+LLUM I TERRITORI · Una experiència immersiva,2026-11-27 11:00:00,"21 Audiovisual, Tarragona, Tarragona, Spain",1000,1000
+El Monólogo de los 80s y 90s - ¡Rie y canta!,2026-11-27 21:15:00,"Palacio de la Prensa, Madrid, Madrid, Spain",1000,1000
+El Monólogo de los 80s y 90s - ¡Rie y canta!,2026-11-27 19:00:00,"Palacio de la Prensa, Madrid, Madrid, Spain",1000,1000
+El Monólogo de los 80s y 90s - ¡Rie y canta!,2026-11-27 20:10:00,"Palacio de la Prensa, Madrid, Madrid, Spain",1000,1000
+"El Show De Los 90s. Para reir, cantar y bailar",2026-11-27 21:00:00,"Teatro Pavón, Madrid, Madrid, Spain",1000,1000
+Tablao Flamenco 1911: El Tablao Más Antiguo del Mundo,2026-11-27 18:00:00,"Tablao Flamenco 1911, Madrid, Madrid, Spain",1000,1000
+Tablao Flamenco 1911: El Tablao Más Antiguo del Mundo,2026-11-27 19:30:00,"Tablao Flamenco 1911, Madrid, Madrid, Spain",1000,1000
+Tablao Flamenco 1911: El Tablao Más Antiguo del Mundo,2026-11-27 21:00:00,"Tablao Flamenco 1911, Madrid, Madrid, Spain",1000,1000
+Tablao Flamenco 1911: El Tablao Más Antiguo del Mundo,2026-11-27 22:30:00,"Tablao Flamenco 1911, Madrid, Madrid, Spain",1000,1000
+DINOLANDIA Y EL BOSQUE ENCANTADO: 2 PARQUES EN UNO,2026-11-27 10:30:00,"El Bosque Encantado, Madrid, Madrid, Spain",1000,1000
+Alfonso de Vilallonga,2026-11-27 20:00:00,"Aclam Club, Barcelona, Barcelona, Spain",1000,1000
+LLUM I TERRITORI · Una experiència immersiva,2026-11-27 19:30:00,"21 Audiovisual, Tarragona, Tarragona, Spain",1000,1000
+LLUM I TERRITORI · Una experiència immersiva,2026-11-27 18:30:00,"21 Audiovisual, Tarragona, Tarragona, Spain",1000,1000
+WAH Show Madrid: El show más espectacular del mundo,2026-11-27 19:30:00,"IFEMA - Pabellón 5.1, Madrid, Madrid, Spain",1000,1000
+Freya Skye - Stars Align Tour,2026-11-27 20:30:00,"Live Las Ventas, Madrid, Madrid, Spain",1000,1000
+Tablao Flamenco Las Tablas,2026-11-28 19:00:00,"Tablao Flamenco Las Tablas, Madrid, Madrid, Spain",1000,1000
+Tablao Flamenco Las Tablas,2026-11-28 21:30:00,"Tablao Flamenco Las Tablas, Madrid, Madrid, Spain",1000,1000
+HOUDINI: 100 AÑOS DE LEYENDA,2026-11-28 19:00:00,"La Casa de la Magia Emilio Ponce, Castellón de la Plana, Castellón , Spain",1000,1000
+"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA",2026-11-28 12:30:00,"Tesoro de la Virgen, Granada, Granada, Spain",1000,1000
+"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA",2026-11-28 15:30:00,"Tesoro de la Virgen, Granada, Granada, Spain",1000,1000
+"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA",2026-11-28 16:30:00,"Tesoro de la Virgen, Granada, Granada, Spain",1000,1000
+"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA",2026-11-28 11:30:00,"Tesoro de la Virgen, Granada, Granada, Spain",1000,1000
+"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA",2026-11-28 15:00:00,"Tesoro de la Virgen, Granada, Granada, Spain",1000,1000
+"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA",2026-11-28 12:00:00,"Tesoro de la Virgen, Granada, Granada, Spain",1000,1000
+"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA",2026-11-28 16:00:00,"Tesoro de la Virgen, Granada, Granada, Spain",1000,1000
+"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA",2026-11-28 09:30:00,"Tesoro de la Virgen, Granada, Granada, Spain",1000,1000
+"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA",2026-11-28 10:00:00,"Tesoro de la Virgen, Granada, Granada, Spain",1000,1000
+"TESORO DE LA VIRGEN DE LAS ANGUSTIAS, GRANADA",2026-11-28 10:30:00,"Tesoro de la Virgen, Granada, Granada, Spain",1000,1000
+U2 The Greatest Show On Earth World Tour,2027-02-23 21:00:00,"Estadio GNP Seguros, Ciudad de México, Ciudad de México, Mexico",1000,1000
+U2 The Greatest Show On Earth World Tour,2027-02-26 21:00:00,"Estadio GNP Seguros, Ciudad de México, Ciudad de México, Mexico",1000,1000
+U2 The Greatest Show On Earth World Tour,2027-02-28 21:00:00,"Estadio GNP Seguros, Ciudad de México, Ciudad de México, Mexico",1000,1000
+U2 The Greatest Show On Earth World Tour,2027-03-02 21:00:00,"Estadio GNP Seguros, Ciudad de México, Ciudad de México, Mexico",1000,1000
+Fuerza Regida,2027-01-28 20:00:00,"Palacio de los Deportes, Ciudad de México, Ciudad de México, Mexico",1000,1000
+Fuerza Regida,2027-01-29 20:00:00,"Palacio de los Deportes, Ciudad de México, Ciudad de México, Mexico",1000,1000
+Fuerza Regida,2027-01-30 20:00:00,"Palacio de los Deportes, Ciudad de México, Ciudad de México, Mexico",1000,1000
+Fuerza Regida,2027-01-31 19:00:00,"Palacio de los Deportes, Ciudad de México, Ciudad de México, Mexico",1000,1000
+Fuerza Regida,2027-02-01 20:00:00,"Palacio de los Deportes, Ciudad de México, Ciudad de México, Mexico",1000,1000
+Fuerza Regida,2027-02-03 20:00:00,"Palacio de los Deportes, Ciudad de México, Ciudad de México, Mexico",1000,1000
+Fuerza Regida,2027-02-04 20:00:00,"Palacio de los Deportes, Ciudad de México, Ciudad de México, Mexico",1000,1000
+Fuerza Regida,2027-02-05 20:00:00,"Palacio de los Deportes, Ciudad de México, Ciudad de México, Mexico",1000,1000
+Fuerza Regida,2027-02-06 20:00:00,"Palacio de los Deportes, Ciudad de México, Ciudad de México, Mexico",1000,1000
+Fuerza Regida,2027-02-07 19:00:00,"Palacio de los Deportes, Ciudad de México, Ciudad de México, Mexico",1000,1000
+Pitbull: I'm Back,2027-02-17 20:00:00,"Palacio de los Deportes, Ciudad de México, Ciudad de México, Mexico",1000,1000
+Pitbull: I'm Back,2027-02-19 21:00:00,"Arena VFG, Tlajomulco de Zuñiga, Jalisco, Mexico",1000,1000
+Pitbull: I'm Back,2027-02-21 20:00:00,"Auditorio Banamex, Monterrey, Nuevo León, Mexico",1000,1000
+Foreigner,2027-02-27 20:30:00,"Escenario GNP Seguros, Monterrey, Nuevo León, Mexico",1000,1000
+Foreigner,2027-02-28 20:30:00,"Auditorio Telmex, Zapopan, Jalisco, Mexico",1000,1000
+Foreigner,2027-03-03 21:00:00,"Auditorio Nacional, Ciudad de México, Ciudad de México, Mexico",1000,1000
+Bruno Mars - The Romantic Tour,2026-12-03 21:00:00,"Estadio GNP Seguros, Ciudad de México, Ciudad de México, Mexico",1000,1000
+Bruno Mars - The Romantic Tour,2026-12-04 21:00:00,"Estadio GNP Seguros, Ciudad de México, Ciudad de México, Mexico",1000,1000
+Bruno Mars - The Romantic Tour,2026-12-07 21:00:00,"Estadio GNP Seguros, Ciudad de México, Ciudad de México, Mexico",1000,1000
+Bruno Mars - The Romantic Tour,2026-12-08 21:00:00,"Estadio GNP Seguros, Ciudad de México, Ciudad de México, Mexico",1000,1000
+Bruno Mars - The Romantic Tour,2026-12-11 21:00:00,"Estadio GNP Seguros, Ciudad de México, Ciudad de México, Mexico",1000,1000
+Niall Horan,2027-05-07 20:00:00,"Palacio de los Deportes, Ciudad de México, Ciudad de México, Mexico",1000,1000
+Niall Horan,2027-05-08 20:00:00,"Palacio de los Deportes, Ciudad de México, Ciudad de México, Mexico",1000,1000
+Niall Horan,2027-05-11 21:00:00,"Arena VFG, Tlajomulco de Zuñiga, Jalisco, Mexico",1000,1000
+Leon Bridges Presents: The Happiness Anytime Tour,2027-03-24 21:00:00,"Teatro Metropolitan, México, Ciudad de México, Mexico",1000,1000
+Individual Comfort Pass Banamex Coca Flow Fest 2026,2026-11-28 14:00:00,"Autodromo Hnos. Rodriguez, México, Ciudad de México, Mexico",1000,1000
+Individual General Coca Flow Fest 2026,2026-11-28 14:00:00,"Autodromo Hnos. Rodriguez, México, Ciudad de México, Mexico",1000,1000
+Individual Banamex Plus Coca Flow Fest 2026,2026-11-28 14:00:00,"Autodromo Hnos. Rodriguez, México, Ciudad de México, Mexico",1000,1000
+Yuridia Las cartas sobre la mesa Tour,2026-12-05 21:00:00,"Coliseo GNP Seguros, Zapopan, Jalisco, Mexico",1000,1000
+FEID-FERXXO-THE GREEN STAR Tour 2027,2027-05-13 20:00:00,"Arena VFG, Tlajomulco de Zuñiga, Jalisco, Mexico",1000,1000
+FEID-FERXXO-THE GREEN STAR Tour 2027,2027-05-21 20:00:00,"Palacio de los Deportes, Ciudad de México, Ciudad de México, Mexico",1000,1000
+FEID-FERXXO-THE GREEN STAR Tour 2027,2027-05-22 20:00:00,"Palacio de los Deportes, Ciudad de México, Ciudad de México, Mexico",1000,1000
+FEID-FERXXO-THE GREEN STAR Tour 2027,2027-05-23 19:00:00,"Palacio de los Deportes, Ciudad de México, Ciudad de México, Mexico",1000,1000
+MANÁ,2026-12-16 21:00:00,"Estadio GNP Seguros, Ciudad de México, Ciudad de México, Mexico",1000,1000
+MANÁ,2026-12-17 21:00:00,"Estadio GNP Seguros, Ciudad de México, Ciudad de México, Mexico",1000,1000
+Kygo Mexico 2027,2027-04-30 20:00:00,"Coliseo GNP Seguros, Zapopan, Jalisco, Mexico",1000,1000
+Kygo Mexico 2027,2027-05-01 21:00:00,"Estadio GNP Seguros, Ciudad de México, Ciudad de México, Mexico",1000,1000
+SOFI TUKKER Presents: ANIMAL TALK,2027-03-24 21:00:00,"Teatro Estudio Cavaret, Zapopan, Jalisco, Mexico",1000,1000
+SOFI TUKKER Presents: ANIMAL TALK,2027-03-26 20:00:00,"Pepsi Center, México, Ciudad de México, Mexico",1000,1000
+Franco Escamilla NUEVO SHOW EL JUICIO,2026-12-11 21:00:00,"Escenario GNP Seguros, Monterrey, Nuevo León, Mexico",1000,1000
+Franco Escamilla NUEVO SHOW EL JUICIO,2026-12-12 21:00:00,"Escenario GNP Seguros, Monterrey, Nuevo León, Mexico",1000,1000
+Franco Escamilla,2027-02-06 21:30:00,"Auditorio Nacional, Ciudad de México, Ciudad de México, Mexico",1000,1000
+Franco Escamilla,2027-02-06 18:00:00,"Auditorio Nacional, Ciudad de México, Ciudad de México, Mexico",1000,1000
+Caifanes,2026-12-04 20:00:00,"Palacio de los Deportes, Ciudad de México, Ciudad de México, Mexico",1000,1000
+Caifanes,2026-12-05 20:00:00,"Palacio de los Deportes, Ciudad de México, Ciudad de México, Mexico",1000,1000
+Caifanes,2026-12-06 19:00:00,"Palacio de los Deportes, Ciudad de México, Ciudad de México, Mexico",1000,1000
+Caifanes,2026-12-11 21:00:00,"Auditorio Banamex, Monterrey, Nuevo León, Mexico",1000,1000
+Caifanes,2026-12-12 21:00:00,"Auditorio Banamex, Monterrey, Nuevo León, Mexico",1000,1000
+"Los Bukis, La Despedida",2026-12-12 21:00:00,"Estadio GNP Seguros, Ciudad de México, Ciudad de México, Mexico",1000,1000
+"Los Bukis, Zona de Discapacidad Auditiva",2026-12-12 21:00:00,"Estadio GNP Seguros, Ciudad de México, Ciudad de México, Mexico",1000,1000
+"Los Bukis, La Despedida",2026-12-18 21:00:00,"Coliseo GNP Seguros, Zapopan, Jalisco, Mexico",1000,1000
+"Los Bukis, La Despedida",2026-12-19 21:00:00,"Coliseo GNP Seguros, Zapopan, Jalisco, Mexico",1000,1000
+Tame Impala - Deadbeat Tour,2027-02-23 21:00:00,"Arena VFG, Tlajomulco de Zuñiga, Jalisco, Mexico",1000,1000
+Tame Impala - Deadbeat Tour,2027-02-28 19:00:00,"Palacio de los Deportes, Ciudad de México, Ciudad de México, Mexico",1000,1000
+Tame Impala - Deadbeat Tour,2027-03-01 20:00:00,"Palacio de los Deportes, Ciudad de México, Ciudad de México, Mexico",1000,1000
+JUNGLE - World Tour 2027,2027-03-17 21:00:00,"Auditorio Telmex, Zapopan, Jalisco, Mexico",1000,1000
+JUNGLE - World Tour 2027,2027-03-19 20:00:00,"Palacio de los Deportes, Ciudad de México, Ciudad de México, Mexico",1000,1000
+JUNGLE - World Tour 2027,2027-03-22 21:00:00,"Auditorio Banamex, Monterrey, Nuevo León, Mexico",1000,1000
+Anuel AA,2027-04-08 21:00:00,"Estadio Borregos, Monterrey, Nuevo León, Mexico",1000,1000
+Anuel AA,2027-04-15 21:00:00,"Coliseo GNP Seguros, Zapopan, Jalisco, Mexico",1000,1000
+Jay Wheeler,2027-05-16 20:00:00,"Pepsi Center, México, Ciudad de México, Mexico",1000,1000
+Gloria Trevi Celebration,2026-11-28 20:00:00,"Auditorio Nacional, Ciudad de México, Ciudad de México, Mexico",1000,1000
+KENSHI YONEZU 2026-2027 WORLD TOUR / GHOST,2027-02-09 20:00:00,"Palacio de los Deportes, Ciudad de México, Ciudad de México, Mexico",1000,1000
+Fontaines D.C.,2027-03-24 20:00:00,"Pepsi Center, México, Ciudad de México, Mexico",1000,1000
+Fontaines D.C.,2027-03-25 20:00:00,"Pepsi Center, México, Ciudad de México, Mexico",1000,1000
+Individual Comfort Pass Electric Daisy Carnival 2027,2027-02-19 15:00:00,"Autodromo Hnos. Rodriguez, México, Ciudad de México, Mexico",1000,1000
+Individual General Electric Daisy Carnival 2027,2027-02-19 15:00:00,"Autodromo Hnos. Rodriguez, México, Ciudad de México, Mexico",1000,1000
+Individual Banamex Plus Electric Daisy Carnival 2027,2027-02-19 15:00:00,"Autodromo Hnos. Rodriguez, México, Ciudad de México, Mexico",1000,1000
+Individual Comfort Pass Electric Daisy Carnival 2027,2027-02-20 15:00:00,"Autodromo Hnos. Rodriguez, México, Ciudad de México, Mexico",1000,1000
+Individual General Electric Daisy Carnival 2027,2027-02-20 15:00:00,"Autodromo Hnos. Rodriguez, México, Ciudad de México, Mexico",1000,1000
+Individual Banamex Plus Electric Daisy Carnival 2027,2027-02-20 15:00:00,"Autodromo Hnos. Rodriguez, México, Ciudad de México, Mexico",1000,1000
+Individual Comfort Pass Electric Daisy Carnival 2027,2027-02-21 15:00:00,"Autodromo Hnos. Rodriguez, México, Ciudad de México, Mexico",1000,1000
+Individual General Electric Daisy Carnival 2027,2027-02-21 15:00:00,"Autodromo Hnos. Rodriguez, México, Ciudad de México, Mexico",1000,1000
+Individual Banamex Plus Electric Daisy Carnival 2027,2027-02-21 15:00:00,"Autodromo Hnos. Rodriguez, México, Ciudad de México, Mexico",1000,1000
+Louis Tomlinson How Did We Get Here? Latin America Tour,2027-04-10 20:00:00,"Estadio GNP Seguros, Ciudad de México, Ciudad de México, Mexico",1000,1000
+Scorpions,2027-08-27 21:00:00,"Auditorio Telmex, Zapopan, Jalisco, Mexico",1000,1000
+Scorpions,2027-08-30 20:00:00,"Palacio de los Deportes, Ciudad de México, Ciudad de México, Mexico",1000,1000
+Scorpions,2027-09-02 20:00:00,"Auditorio Banamex, Monterrey, Nuevo León, Mexico",1000,1000
+Scorpions (Pista General de Pie),2027-09-02 20:00:00,"Auditorio Banamex, Monterrey, Nuevo León, Mexico",1000,1000
+Now Clap! Bob The Drag Queen´s on Tour,2027-04-17 21:00:00,"Auditorio BB, México, Ciudad de México, Mexico",1000,1000
+Ricky Montgomery The Monty Tour,2027-05-21 21:00:00,"El Lunario del Auditorio Nacional, Ciudad de México, Ciudad de México, Mexico",1000,1000
+Individual Comfort Pass Banamex Coca Flow Fest 2026,2026-11-29 14:00:00,"Autodromo Hnos. Rodriguez, México, Ciudad de México, Mexico",1000,1000
+Individual Banamex Plus Coca Flow Fest 2026,2026-11-29 14:00:00,"Autodromo Hnos. Rodriguez, México, Ciudad de México, Mexico",1000,1000
+Individual General Coca Flow Fest 2026,2026-11-29 14:00:00,"Autodromo Hnos. Rodriguez, México, Ciudad de México, Mexico",1000,1000
+Apocalyptica,2027-01-14 21:00:00,"Escenario GNP Seguros, Monterrey, Nuevo León, Mexico",1000,1000
+Apocalyptica,2027-01-16 20:00:00,"Auditorio Nacional, Ciudad de México, Ciudad de México, Mexico",1000,1000
+Las Leonas,2026-11-28 20:30:00,"Teatro Fernando Soler (CTMF), México, Ciudad de México, Mexico",1000,1000
+Las Leonas,2026-11-28 18:00:00,"Teatro Fernando Soler (CTMF), México, Ciudad de México, Mexico",1000,1000
+Las Leonas,2026-11-29 17:00:00,"Teatro Fernando Soler (CTMF), México, Ciudad de México, Mexico",1000,1000
+Las Leonas,2026-12-05 18:00:00,"Teatro Fernando Soler (CTMF), México, Ciudad de México, Mexico",1000,1000
+Las Leonas,2026-12-05 20:30:00,"Teatro Fernando Soler (CTMF), México, Ciudad de México, Mexico",1000,1000
+Las Leonas,2026-12-06 17:00:00,"Teatro Fernando Soler (CTMF), México, Ciudad de México, Mexico",1000,1000
+Las Leonas,2026-12-12 20:30:00,"Teatro Fernando Soler (CTMF), México, Ciudad de México, Mexico",1000,1000
+Las Leonas,2026-12-12 18:00:00,"Teatro Fernando Soler (CTMF), México, Ciudad de México, Mexico",1000,1000
+Las Leonas,2026-12-13 17:00:00,"Teatro Fernando Soler (CTMF), México, Ciudad de México, Mexico",1000,1000
+Las Leonas,2026-12-19 18:00:00,"Teatro Fernando Soler (CTMF), México, Ciudad de México, Mexico",1000,1000
+Las Leonas,2026-12-19 20:30:00,"Teatro Fernando Soler (CTMF), México, Ciudad de México, Mexico",1000,1000
+Las Leonas,2026-12-20 17:00:00,"Teatro Fernando Soler (CTMF), México, Ciudad de México, Mexico",1000,1000
+"El Divo ""Eternamente""",2027-01-20 20:30:00,"Auditorio Nacional, Ciudad de México, Ciudad de México, Mexico",1000,1000
+"Luis Angel ""El Flaco""",2027-02-20 21:00:00,"Escenario GNP Seguros, Monterrey, Nuevo León, Mexico",1000,1000
+Till Lindemann - World Tour 2027,2027-04-30 21:00:00,"Pepsi Center, México, Ciudad de México, Mexico",1000,1000
+Emmanuel Sinfónico,2026-12-03 20:30:00,"Auditorio Nacional, Ciudad de México, Ciudad de México, Mexico",1000,1000
+Emmanuel Sinfonico,2027-02-25 21:00:00,"Auditorio Telmex, Zapopan, Jalisco, Mexico",1000,1000
+Emmanuel Sinfonico,2027-02-27 21:00:00,"Auditorio Banamex, Monterrey, Nuevo León, Mexico",1000,1000
+Diplo´s Run Club Ciudad de México Vip,2027-01-10 09:00:00,"Autodromo Hnos. Rodriguez, México, Ciudad de México, Mexico",1000,1000
+Gorillaz,2026-12-09 21:00:00,"Coliseo GNP Seguros, Zapopan, Jalisco, Mexico",1000,1000
+Gorillaz,2026-12-11 20:00:00,"Palacio de los Deportes, Ciudad de México, Ciudad de México, Mexico",1000,1000
+Marca Registrada,2027-02-20 21:00:00,"Auditorio Telmex, Zapopan, Jalisco, Mexico",1000,1000
+Eslabon Armado,2026-12-02 21:00:00,"Teatro Metropolitan, México, Ciudad de México, Mexico",1000,1000
+ATARASHII GAKKO!,2026-12-08 21:00:00,"Velodromo, Ciudad de México, Ciudad de México, Mexico",1000,1000
+"Grupo Niche ""Niche Disco Tour""",2027-04-18 19:00:00,"Auditorio Nacional, Ciudad de México, Ciudad de México, Mexico",1000,1000
+Carlos Ballarta,2026-12-12 20:00:00,"Auditorio Telmex, Zapopan, Jalisco, Mexico",1000,1000
+Panteón Rococo,2026-12-26 21:00:00,"Estadio GNP Seguros, Ciudad de México, Ciudad de México, Mexico",1000,1000
+"Panteón Rococo, Zona de Discapacidad Auditiva",2026-12-26 21:00:00,"Estadio GNP Seguros, Ciudad de México, Ciudad de México, Mexico",1000,1000
+Saint Levant,2027-02-02 21:00:00,"El Lunario del Auditorio Nacional, Ciudad de México, Ciudad de México, Mexico",1000,1000
+Bad Religion,2027-03-11 20:30:00,"Pabellón del Palacio de los Deportes, México, Ciudad de México, Mexico",1000,1000
+Lupita D'alessio,2027-02-26 20:30:00,"Auditorio Nacional, Ciudad de México, Ciudad de México, Mexico",1000,1000
+Kali Uchis - Invitada Francisca Valenzuela,2026-12-02 21:00:00,"Auditorio Telmex, Zapopan, Jalisco, Mexico",1000,1000
+"Pedro Capó, Fulanito Tour",2027-04-24 21:00:00,"El Lunario del Auditorio Nacional, Ciudad de México, Ciudad de México, Mexico",1000,1000
+Calle 24,2027-03-13 21:00:00,"Auditorio Telmex, Zapopan, Jalisco, Mexico",1000,1000
+Cypress Hill,2027-04-01 21:00:00,"Pepsi Center, México, Ciudad de México, Mexico",1000,1000
+Yuri,2026-12-01 20:30:00,"Auditorio Nacional, Ciudad de México, Ciudad de México, Mexico",1000,1000
+Urbano Fest,2027-02-20 19:00:00,"Pepsi Center, México, Ciudad de México, Mexico",1000,1000
+The Warning - Everything's Falling World Tour,2027-02-05 21:00:00,"Estadio GNP Seguros, Ciudad de México, Ciudad de México, Mexico",1000,1000
+Urbano Fest,2027-02-21 19:00:00,"Pepsi Center, México, Ciudad de México, Mexico",1000,1000
+Pimpinela,2027-02-13 20:30:00,"Auditorio Nacional, Ciudad de México, Ciudad de México, Mexico",1000,1000
+LP,2026-11-25 21:00:00,"Auditorio Telmex, Zapopan, Jalisco, Mexico",1000,1000
+Lasso,2027-06-05 20:00:00,"Pepsi Center, México, Ciudad de México, Mexico",1000,1000
+Lasso,2027-06-12 21:00:00,"C3 Stage GDL, Guadalajara, Jalisco, Mexico",1000,1000
+Concierto Despecho 2026,2026-12-12 18:00:00,"Estadio Alfredo Harp Helú, Ciudad de México, Ciudad de México, Mexico",1000,1000
+Maria Jose,2026-11-27 21:00:00,"Auditorio Banamex, Monterrey, Nuevo León, Mexico",1000,1000
+Maria Jose,2026-12-10 20:30:00,"Auditorio Nacional, Ciudad de México, Ciudad de México, Mexico",1000,1000
+Maria Jose,2026-12-11 20:30:00,"Auditorio Nacional, Ciudad de México, Ciudad de México, Mexico",1000,1000
+La Cotorrisa,2026-12-18 21:00:00,"Auditorio Telmex, Zapopan, Jalisco, Mexico",1000,1000
+Aterciopelados,2026-12-10 20:30:00,"Teatro Metropolitan, México, Ciudad de México, Mexico",1000,1000
+Banda Machos,2026-12-05 20:00:00,"Monumental Plaza De Toros México, México, Ciudad de México, Mexico",1000,1000
+Phoebe Bridgers,2027-05-13 20:00:00,"Palacio de los Deportes, Ciudad de México, Ciudad de México, Mexico",1000,1000
+Moenia,2026-12-02 21:30:00,"La Maraka, México, Ciudad de México, Mexico",1000,1000
+Moenia,2026-12-15 21:30:00,"La Maraka, México, Ciudad de México, Mexico",1000,1000
+Rey Ruiz 'La gira del Rey',2027-01-28 21:30:00,"La Maraka, México, Ciudad de México, Mexico",1000,1000
+Abono Pumas Apertura 2026,2026-12-31 12:00:00,"Estadio Olimpico Universitario, México, Ciudad de México, Mexico",1000,1000
+"""The Hayley Williams Show""",2027-01-13 19:00:00,"Auditorio Nacional, Ciudad de México, Ciudad de México, Mexico",1000,1000
+"""The Hayley Williams Show""",2027-01-15 19:00:00,"Auditorio Banamex, Monterrey, Nuevo León, Mexico",1000,1000
+"""The Hayley Williams Show""",2027-01-17 19:00:00,"Auditorio Telmex, Zapopan, Jalisco, Mexico",1000,1000
+Peter Hook and the Light,2027-03-05 20:30:00,"Pabellón del Palacio de los Deportes, México, Ciudad de México, Mexico",1000,1000
+Annie El Musical - Temporada Navideña,2026-12-26 16:00:00,"Escenario GNP Seguros, Monterrey, Nuevo León, Mexico",1000,1000
+Annie El Musical - Temporada Navideña,2026-12-26 20:00:00,"Escenario GNP Seguros, Monterrey, Nuevo León, Mexico",1000,1000
+Annie El Musical - Temporada Navideña,2026-12-27 17:00:00,"Escenario GNP Seguros, Monterrey, Nuevo León, Mexico",1000,1000
+Annie El Musical - Temporada Navideña,2026-12-27 13:00:00,"Escenario GNP Seguros, Monterrey, Nuevo León, Mexico",1000,1000
+Metric x Broken Social Scene x Stars,2027-04-13 20:00:00,"Escenario GNP Seguros, Monterrey, Nuevo León, Mexico",1000,1000
+Metric x Broken Social Scene x Stars,2027-04-15 20:00:00,"Teatro Diana (GDL), Guadalajara, Jalisco, Mexico",1000,1000
+Hermanos De Leche,2026-12-04 21:00:00,"Escenario GNP Seguros, Monterrey, Nuevo León, Mexico",1000,1000
+Hermanos De Leche,2026-12-05 21:00:00,"Escenario GNP Seguros, Monterrey, Nuevo León, Mexico",1000,1000
+Metric x Broken Social Scene x Stars,2027-04-17 20:00:00,"Pepsi Center, México, Ciudad de México, Mexico",1000,1000
+Abono Pumas Temporada AP26 - CL27,2027-06-19 12:00:00,"Estadio Olimpico Universitario, México, Ciudad de México, Mexico",1000,1000
+David Bisbal,2026-12-04 20:30:00,"Auditorio Nacional, Ciudad de México, Ciudad de México, Mexico",1000,1000
+Jesse & Joy,2026-12-06 18:00:00,"Auditorio Nacional, Ciudad de México, Ciudad de México, Mexico",1000,1000
+Jesse & Joy,2027-02-14 19:00:00,"Auditorio Nacional, Ciudad de México, Ciudad de México, Mexico",1000,1000
+Black Label Society,2027-01-23 21:00:00,"Velodromo, Ciudad de México, Ciudad de México, Mexico",1000,1000
+Sin Bandera,2027-02-07 19:30:00,"Auditorio Nacional, Ciudad de México, Ciudad de México, Mexico",1000,1000
+Margaret Cho | Invitada especial: Michelle Rodríguez,2027-01-23 21:30:00,"La Maraka, México, Ciudad de México, Mexico",1000,1000
+Aleks Syntek,2027-02-12 21:30:00,"La Maraka, México, Ciudad de México, Mexico",1000,1000
+Lila Downs,2027-03-14 19:00:00,"Auditorio Telmex, Zapopan, Jalisco, Mexico",1000,1000
+Mon Laferte,2026-12-15 21:00:00,"Auditorio Banamex, Monterrey, Nuevo León, Mexico",1000,1000
+Mon Laferte,2026-12-16 21:00:00,"Auditorio Banamex, Monterrey, Nuevo León, Mexico",1000,1000
+"Damien Rice ""O""  25th Anniversary World Tour",2027-05-08 20:00:00,"Auditorio BB, México, Ciudad de México, Mexico",1000,1000
+JET 2027 US & Mexico Tour,2027-02-17 20:00:00,"Foro Puebla, Mexico, Ciudad de México, Mexico",1000,1000
+Melendi,2027-02-04 20:30:00,"Auditorio Nacional, Ciudad de México, Ciudad de México, Mexico",1000,1000
+Melendi,2027-02-10 21:00:00,"Auditorio Telmex, Zapopan, Jalisco, Mexico",1000,1000
+Caloncho (General de pie),2026-11-27 20:30:00,"Auditorio Nacional, Ciudad de México, Ciudad de México, Mexico",1000,1000
+Caloncho,2026-11-27 20:30:00,"Auditorio Nacional, Ciudad de México, Ciudad de México, Mexico",1000,1000
+The Mars Volta,2026-11-29 20:00:00,"Pepsi Center, México, Ciudad de México, Mexico",1000,1000
+Madero - Querido José Tour,2027-03-06 21:00:00,"Estadio Borregos, Monterrey, Nuevo León, Mexico",1000,1000
+NSQK,2027-01-23 21:00:00,"Estadio GNP Seguros, Ciudad de México, Ciudad de México, Mexico",1000,1000
+"NSQK, Zona de Discapacidad Auditiva",2027-01-23 21:00:00,"Estadio GNP Seguros, Ciudad de México, Ciudad de México, Mexico",1000,1000
+Avatar,2027-01-22 21:00:00,"Teatro Estudio Cavaret, Zapopan, Jalisco, Mexico",1000,1000
+Avatar,2027-01-23 21:00:00,"Escenario GNP Seguros, Monterrey, Nuevo León, Mexico",1000,1000
+"""The Hayley Williams Show"" (Numerado)",2026-11-26 19:00:00,"Auditorio Nacional, Ciudad de México, Ciudad de México, Mexico",1000,1000
+"""The Hayley Williams Show"" (General de pie)",2026-11-26 19:00:00,"Auditorio Nacional, Ciudad de México, Ciudad de México, Mexico",1000,1000
+Trueno,2026-11-24 21:00:00,"Auditorio Telmex, Zapopan, Jalisco, Mexico",1000,1000
+Trueno***SUITES***,2026-11-26 21:00:00,"Auditorio Banamex, Monterrey, Nuevo León, Mexico",1000,1000
+Trueno,2026-11-26 21:00:00,"Auditorio Banamex, Monterrey, Nuevo León, Mexico",1000,1000
+Jesse & Joy The Christmas Edition,2027-12-09 20:30:00,"Auditorio Nacional, Ciudad de México, Ciudad de México, Mexico",1000,1000
+División Minúscula,2026-12-18 21:00:00,"Palacio de los Deportes, Ciudad de México, Ciudad de México, Mexico",1000,1000
+La Oreja de Van Gogh,2027-07-02 21:00:00,"Arena VFG, Tlajomulco de Zuñiga, Jalisco, Mexico",1000,1000
+Ludovico Einaudi: Solo Piano,2027-02-24 20:30:00,"Teatro Metropolitan, México, Ciudad de México, Mexico",1000,1000

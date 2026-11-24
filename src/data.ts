@@ -1,33 +1,20 @@
-
-import { SQL } from "bun";
+import { sql } from "./db/connection";
 import { parse } from "csv-parse/sync";
 
 // Rutas de los CSV
 const USERS_CSV = `${import.meta.dir}/../data/users.csv`;
 const EVENTS_CSV = `${import.meta.dir}/../data/events.csv`;
 
-// Conexión a PostgreSQL
-const DATABASE_URL = Bun.env.DATABASE_URL;
-
-if (!DATABASE_URL) {
-    throw new Error("No se ha definido DATABASE_URL en el .env");
-}
-
-const sql = new SQL(DATABASE_URL);
-
 // Tipos
-
 type Row = Record<string, string>;
 
 // Utilidades
-
 function clean(v?: string) {
     const t = v?.trim();
     return t ? t : null;
 }
 
 // Lectura de CSV
-
 const usersRaw: Row[] = parse(
     await Bun.file(USERS_CSV).text(),
     {
@@ -48,8 +35,7 @@ const eventsRaw: Row[] = parse(
     }
 );
 
-// Transformación de datos
-
+// Transformación de usuarios
 const users = usersRaw
     .filter(r => clean(r.name) !== null && clean(r.email) !== null)
     .map(r => ({
@@ -57,36 +43,49 @@ const users = usersRaw
         email: clean(r.email)!
     }));
 
+// Transformación de eventos
 const events = eventsRaw
-    .filter(r => clean(r.name) !== null && clean(r.location) !== null)
     .map(r => {
+        const name = clean(r.name);
         const date = clean(r.event_date);
+        const location = clean(r.location);
+        const capacityRaw = clean(r.capacity);
 
-        if (date !== null && Number.isNaN(Date.parse(date))) {
-            throw new Error(`Fecha no válida en el evento: ${r.name}`);
+        if (!name || !date || !capacityRaw) {
+            return null;
+        }
+
+        if (Number.isNaN(Date.parse(date))) {
+            throw new Error(`Fecha no válida en el evento: ${name}`);
+        }
+
+        const capacity = Number(capacityRaw);
+
+        if (!Number.isInteger(capacity) || capacity < 0) {
+            throw new Error(`Capacidad no válida en el evento: ${name}`);
         }
 
         return {
-            name: clean(r.name)!,
-            event_date: date === null ? null : new Date(date),
-            location: clean(r.location)!
+            name,
+            event_date: new Date(date),
+            location,
+            capacity,
+            available_tickets: capacity
         };
-    });
+    })
+    .filter(event => event !== null);
 
 // Información de lectura
-
 console.log(
     `Usuarios: ${usersRaw.length} leídos, ${users.length} válidos\n` +
     `Eventos: ${eventsRaw.length} leídos, ${events.length} válidos`
 );
 
 // Ingesta de datos
-
 try {
     await sql.begin(async tx => {
 
         // Protección frente a duplicados
-
         const [{ usersCount }] = await tx`
             SELECT COUNT(*)::int AS "usersCount"
             FROM users
@@ -107,7 +106,13 @@ try {
             }
 
             await tx`
-                TRUNCATE TABLE tickets, purchases, events, users
+                TRUNCATE TABLE
+                    refund_details,
+                    refunds,
+                    tickets,
+                    purchases,
+                    events,
+                    users
                 RESTART IDENTITY CASCADE
             `;
 
@@ -115,13 +120,11 @@ try {
         }
 
         // Inserción de usuarios
-
         if (users.length > 0) {
             await tx`INSERT INTO users ${tx(users)}`;
         }
 
         // Inserción de eventos
-
         if (events.length > 0) {
             await tx`INSERT INTO events ${tx(events)}`;
         }
@@ -134,6 +137,6 @@ try {
 
 } finally {
     await sql.close();
-} 
+}
 
 console.log("Ingesta completada");

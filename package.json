@@ -4,8 +4,12 @@
   "type": "module",
   "private": true,
   "scripts": {
-    "ingest": "bun run src/data.ts",
+    "ingest-dev": "bun --env-file=.env run src/data.ts",
+    "ingest-test": "bun --env-file=.env.test run src/data.ts",
+    "db-init-dev": "docker exec -i sync-postgres psql -U ticketing_user -d ticketing < docker/postgres/init.sql",
+    "db-init-test": "docker exec -i sync-postgres psql -U ticketing_user -d ticketing_test < docker/postgres/init.sql",
     "dev": "bun --hot src/index.ts",
+    "test": "bun --bun env-cmd -f .env.test vitest run --fileParallelism=false",
     "typecheck": "bun check"
   },
   "devDependencies": {
@@ -16,6 +20,9 @@
   },
   "dependencies": {
     "csv-parse": "^7.0.3",
-    "hono": "^4.13.17"
+    "env-cmd": "^11.0.0",
+    "hono": "^4.13.17",
+    "postgres": "^4.1.1",
+    "vitest": "^5.1.1"
   }
 }
