@@ -66,12 +66,18 @@ export class PurchaseRepository {
         return await sql.begin(async (tx) => {
 
             // Actualizar la disponibilidad de entradas del evento.
-            await tx`
+            const [event] = await tx`
                 UPDATE events
                 SET available_tickets = available_tickets - ${data.quantity}
                 WHERE event_id = ${data.eventId}
+                AND available_tickets >= ${data.quantity}
+                RETURNING event_id
             `;
 
+            if (!event) {
+                throw new Error("Evento inexistente o entradas insuficientes");
+            }
+            
             // Insertar el registro de la compra.
             const purchase = await this.insertPurchase(data, tx);
 

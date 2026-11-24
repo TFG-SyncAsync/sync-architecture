@@ -9,7 +9,7 @@
     "db-init-dev": "docker exec -i sync-postgres psql -U ticketing_user -d ticketing < docker/postgres/init.sql",
     "db-init-test": "docker exec -i sync-postgres psql -U ticketing_user -d ticketing_test < docker/postgres/init.sql",
     "dev": "bun --hot src/index.ts",
-    "test": "bun --bun env-cmd -f .env.test vitest run --fileParallelism=false",
+    "test": "env-cmd -f .env.test bun test --no-parallel",
     "typecheck": "bun check"
   },
   "devDependencies": {
