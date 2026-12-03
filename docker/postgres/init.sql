@@ -57,7 +57,6 @@ CREATE TABLE IF NOT EXISTS purchases (
         CHECK (
             status IN (
                 'CONFIRMED',
-                'CANCELLED',
                 'PARTIALLY_REFUNDED',
                 'REFUNDED'
             )
@@ -107,7 +106,6 @@ CREATE TABLE IF NOT EXISTS refunds (
     CONSTRAINT chk_refund_status
         CHECK (
             status IN (
-                'PENDING',
                 'APPROVED',
                 'REJECTED'
             )
@@ -117,6 +115,14 @@ CREATE TABLE IF NOT EXISTS refunds (
         CHECK (
             resolved_at IS NULL
             OR resolved_at >= requested_at
+        ),
+
+    CONSTRAINT chk_refund_resolution
+        CHECK (
+            (status = 'PENDING' AND resolved_at IS NULL)
+            OR
+            (status IN ('APPROVED', 'REJECTED')
+                AND resolved_at IS NOT NULL)
         )
 );
 
@@ -159,6 +165,3 @@ CREATE INDEX IF NOT EXISTS idx_tickets_purchase_id
 
 CREATE INDEX IF NOT EXISTS idx_refunds_purchase_id
     ON refunds(purchase_id);
-
-CREATE INDEX IF NOT EXISTS idx_refund_details_ticket_id
-    ON refund_details(ticket_id);

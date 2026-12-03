@@ -1,4 +1,4 @@
-import type { ICreatePurchase } from "../models/purchase.model";
+import type { ICreatePurchase, IPurchase } from "../models/purchase.model";
 import { randomUUID } from "node:crypto";
 import { sql } from "../db/connection";
 
@@ -13,7 +13,7 @@ export class PurchaseRepository {
      * @param tx - Transacción SQL en la que se ejecutará la consulta.
      * @returns La compra creada.
      */
-    async insertPurchase(data: ICreatePurchase, tx: any) {
+    async insertPurchase(data: ICreatePurchase, tx: any): Promise<IPurchase> {
         const [purchase] = await tx`
             INSERT INTO purchases (
                 user_id,
@@ -29,9 +29,15 @@ export class PurchaseRepository {
                 ${data.totalAmount},
                 'CONFIRMED'
             )
-            RETURNING *
+            RETURNING 
+                purchase_id AS "purchaseId",
+                user_id AS "userId",
+                event_id AS "eventId",
+                quantity,
+                purchase_date AS "purchaseDate",
+                total_amount AS "totalAmount",
+                status
         `;
-
         return purchase;
     }
 
@@ -53,7 +59,10 @@ export class PurchaseRepository {
 
         return await tx`
             INSERT INTO tickets ${tx(tickets)}
-            RETURNING *
+            RETURNING 
+                purchase_id AS "purchaseId",
+                ticket_id AS "ticketId",
+                ticket_code AS "ticketCode"
         `;
     }
 
@@ -74,7 +83,7 @@ export class PurchaseRepository {
                 SET available_tickets = available_tickets - ${data.quantity}
                 WHERE event_id = ${data.eventId}
                 AND available_tickets >= ${data.quantity}
-                RETURNING event_id
+                RETURNING event_id AS eventId
             `;
 
             if (!event) {
@@ -86,7 +95,7 @@ export class PurchaseRepository {
 
             // Generar e insertar los tickets correspondientes a la compra.
             const tickets = await this.insertTickets(
-                purchase.purchase_id,
+                purchase.purchaseId,
                 data.quantity,
                 tx
             );
