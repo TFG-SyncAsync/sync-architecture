@@ -1,9 +1,4 @@
-
-import type {
-    ICreateRefund,
-    ICreateRefundDetail,
-    IRefund
-} from "../models/refund.model";
+import type { ICreateRefund, ICreateRefundDetail, IRefund } from "../models/refund.model";
 import { sql } from "../db/connection";
 
 export class RefundRepository {
