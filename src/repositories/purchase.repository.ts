@@ -1,8 +1,11 @@
 import type { ICreatePurchase } from "../models/purchase.model";
+import { randomUUID } from "node:crypto";
 import { sql } from "../db/connection";
 
+/**
+ * Repositorio encargado de gestionar la persistencia y consulta de compras.
+ */
 export class PurchaseRepository {
-
     /**
      * Inserta una nueva compra en la base de datos.
      *
@@ -44,7 +47,7 @@ export class PurchaseRepository {
     async insertTickets(purchaseId: number, quantity: number, tx: any) {
         const tickets = Array.from({ length: quantity }, () => ({
             purchase_id: purchaseId,
-            ticket_code: crypto.randomUUID(),
+            ticket_code: randomUUID(),
             status: "VALID"
         }));
 

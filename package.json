@@ -13,7 +13,8 @@
     "typecheck": "bun check"
   },
   "devDependencies": {
-    "@types/bun": "latest"
+    "@types/bun": "^1.4.5",
+    "@types/node": "^26.6.11"
   },
   "peerDependencies": {
     "typescript": "^7"
