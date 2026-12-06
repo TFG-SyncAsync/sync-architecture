@@ -106,11 +106,11 @@ describe("PurchaseRepository", () => {
         expect(rejected).toHaveLength(5);
         expect(await getAvailableTickets(eventId)).toBe(0);
 
-        const [{ count }] = await sql`
+        const [row] = await sql`
             SELECT COUNT(*)::int AS count FROM tickets t
             JOIN purchases p ON p.purchase_id = t.purchase_id
             WHERE p.event_id = ${eventId}
         `;
-        expect(count).toBe(5);
+        expect(row!.count).toBe(5);
     });
 });
