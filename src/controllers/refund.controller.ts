@@ -7,9 +7,12 @@ const refundRepository = new RefundRepository();
 const refundService = new RefundService(refundRepository);
 
 /**
- * 
- * @param c 
- * @returns 
+ * Crea un nuevo reembolso a partir de los datos recibidos en la petición HTTP.
+ * Valida los datos de entrada, delega las reglas de negocio al servicio
+ * y devuelve el reembolso creado.
+ *
+ * @param c - Contexto de Hono que contiene la petición y permite generar la respuesta.
+ * @returns El reembolso creado (201), un error de validación (400) o un error gestionado por handleError.
  */
 export const createRefund = async (c: Context) => {
 
@@ -19,7 +22,7 @@ export const createRefund = async (c: Context) => {
     if (!Number.isInteger(purchaseId)) {
       return c.json({ error: "purchaseId debe ser un entero" }, 400);
     }
-    if (typeof amount !== "number") {
+    if (typeof amount !== "number" || !Number.isFinite(amount)) {
       return c.json({ error: "amount debe ser un número" }, 400);
     }
     if (!Array.isArray(details)) {
