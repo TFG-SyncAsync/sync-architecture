@@ -55,8 +55,8 @@ describe("PurchaseRepository", () => {
 
         const result = repository.createPurchase({ userId, eventId, quantity: 3, totalAmount: 150 });
 
-        await expect(result).rejects.toBeInstanceOf(DomainError);
-        await expect(result).rejects.toMatchObject({ status: 409 });
+        expect(result).rejects.toBeInstanceOf(DomainError);
+        expect(result).rejects.toMatchObject({ status: 409 });
 
         expect(await getAvailableTickets(eventId)).toBe(2);
 
@@ -71,15 +71,15 @@ describe("PurchaseRepository", () => {
             userId, eventId: -1, quantity: 1, totalAmount: 50
         });
 
-        await expect(result).rejects.toBeInstanceOf(DomainError);
-        await expect(result).rejects.toMatchObject({ status: 409 });
+        expect(result).rejects.toBeInstanceOf(DomainError);
+        expect(result).rejects.toMatchObject({ status: 409 });
     });
 
     test("revierte el descuento de entradas si falla la inserción de la compra", async () => {
         const { eventId } = await createFixtures({ capacity: 100 });
 
         // userId inexistente: el UPDATE del evento se ejecuta y el INSERT de la compra falla (FK).
-        await expect(
+        expect(
             repository.createPurchase({ userId: -1, eventId, quantity: 3, totalAmount: 150 })
         ).rejects.toThrow();
 

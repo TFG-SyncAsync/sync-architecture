@@ -1,7 +1,7 @@
 import { randomUUID } from "node:crypto";
 import { sql } from "../../src/db/connection";
 
-// Seguro de vida: nunca ejecutar los tests contra una base que no sea de test.
+// Nunca ejecutar los tests contra una base que no sea de test.
 const dbPath = new URL(Bun.env.DATABASE_URL!).pathname;
 if (!dbPath.endsWith("_test")) {
     throw new Error(`Los tests solo pueden ejecutarse contra una base *_test (actual: ${dbPath})`);
@@ -10,7 +10,7 @@ if (!dbPath.endsWith("_test")) {
 const userIds: number[] = [];
 const eventIds: number[] = [];
 
-/** Crea un usuario y un evento únicos para una prueba. */
+// Crea un usuario y un evento únicos para una prueba. 
 export async function createFixtures(options: { capacity?: number; available?: number } = {}) {
     const capacity = options.capacity ?? 100;
     const available = options.available ?? capacity;
