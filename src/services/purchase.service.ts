@@ -17,7 +17,7 @@ export class PurchaseService {
      * @param data - Objeto con los datos necesarios para crear la compra.
      * @returns Promesa que se resuelve con la compra creada y persistida.
      */
-    async createPurchase(data: ICreatePurchase) {
+    async createPurchase(data: ICreatePurchase): Promise<ICreatePurchase> {
 
         // Validar los datos de la compra.
         if (data.quantity <= 0) {

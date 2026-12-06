@@ -17,7 +17,13 @@ const refundService = new RefundService(refundRepository);
 export const createRefund = async (c: Context) => {
 
   try {
-    const { purchaseId, amount, details } = await c.req.json();
+    const body = await c.req.json().catch(() => null);
+
+    if (body === null || typeof body !== "object") {
+      return c.json({ error: "El cuerpo de la petición debe ser un JSON válido" }, 400);
+    }
+    
+    const { purchaseId, amount, details } = body;
 
     if (!Number.isInteger(purchaseId)) {
       return c.json({ error: "purchaseId debe ser un entero" }, 400);

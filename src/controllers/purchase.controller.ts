@@ -16,7 +16,13 @@ const purchaseService = new PurchaseService(purchaseRepository);
  */
 export const createPurchase = async (c: Context) => {
   try {
-    const { userId, eventId, quantity, totalAmount } = await c.req.json();
+    const body = await c.req.json().catch(() => null);
+
+    if (body === null || typeof body !== "object") {
+      return c.json({ error: "El cuerpo de la petición debe ser un JSON válido" }, 400);
+    }
+
+    const { userId, eventId, quantity, totalAmount } = body;
 
     if (!Number.isInteger(userId) || !Number.isInteger(eventId) || !Number.isInteger(quantity)) {
       return c.json({ error: "userId, eventId y quantity deben ser enteros" }, 400);
