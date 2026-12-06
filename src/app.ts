@@ -1,12 +1,10 @@
 import { Hono } from "hono";
+import { refundRoutes } from "./routes/refund.route";
+import { purchaseRoutes } from "./routes/purchase.route";
 
 const app = new Hono();
 
-app.get("/", (c) => {
-    return c.json({ status: "ok" });
-});
+app.route("/purchases", purchaseRoutes);
+app.route("/refunds", refundRoutes);
 
-export default {
-    port: 3000,
-    fetch: app.fetch,
-};
+export default app;

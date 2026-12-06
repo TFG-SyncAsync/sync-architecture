@@ -1,22 +1,13 @@
 import type { ICreateRefund, ICreateRefundDetail, IRefund } from "../models/refund.model";
+import { DomainError } from "../errors/domain.error";
 import { sql } from "../db/connection";
 
 export class RefundRepository {
 
     async insertRefund(data: ICreateRefund, tx: any): Promise<IRefund> {
         const [refund] = await tx`
-            INSERT INTO refunds (
-                purchase_id,
-                amount,
-                status,
-                resolved_at
-            )
-            VALUES (
-                ${data.purchaseId},
-                ${data.amount},
-                'APPROVED',
-                CURRENT_TIMESTAMP
-            )
+            INSERT INTO refunds (purchase_id, amount, status, resolved_at)
+            VALUES (${data.purchaseId}, ${data.amount}, 'APPROVED', CURRENT_TIMESTAMP)
             RETURNING
                 refund_id AS "refundId",
                 purchase_id AS "purchaseId",
@@ -47,31 +38,44 @@ export class RefundRepository {
     async createRefund(data: ICreateRefund, details: ICreateRefundDetail[]): Promise<IRefund> {
         return await sql.begin(async (tx) => {
 
-            // Crear el reembolso
-            const refund = await this.insertRefund(data, tx);
+            const [purchase] = await tx`
+                SELECT purchase_id
+                FROM purchases
+                WHERE purchase_id = ${data.purchaseId}
+                FOR UPDATE
+            `;
 
-            // Insertar los tickets asociados al reembolso
-            await this.insertRefundDetails(
-                refund.refundId,
-                details,
-                tx
-            );
+            if (!purchase) {
+                throw new DomainError("La compra no existe", 404);
+            }
 
-            // Marcar los tickets como reembolsados
+            // 1) Validar y marcar los tickets ANTES de insertar el reembolso
             const ticketIds = details.map((detail) => detail.ticketId);
-            await tx`
+            const updated = await tx`
                 UPDATE tickets
                 SET status = 'REFUNDED'
                 WHERE ticket_id IN ${tx(ticketIds)}
+                AND purchase_id = ${data.purchaseId}
+                AND status = 'VALID'
+                RETURNING ticket_id
             `;
 
-            // Actualizar el estado de la compra
+            if (updated.length !== ticketIds.length) {
+                throw new DomainError(
+                    "Algún ticket no pertenece a la compra o ya fue reembolsado",
+                    409
+                );
+            }
+
+            // 2) Ahora sí, crear el reembolso y sus detalles
+            const refund = await this.insertRefund(data, tx);
+            await this.insertRefundDetails(refund.refundId, details, tx);   
+
             await tx`
                 UPDATE purchases
                 SET status = CASE
                     WHEN NOT EXISTS (
-                        SELECT 1
-                        FROM tickets
+                        SELECT 1 FROM tickets
                         WHERE purchase_id = ${data.purchaseId}
                           AND status = 'VALID'
                     )
@@ -81,16 +85,14 @@ export class RefundRepository {
                 WHERE purchase_id = ${data.purchaseId}
             `;
 
-            // Devolver las entradas al aforo disponible del evento
             await tx`
                 UPDATE events
                 SET available_tickets = available_tickets + ${details.length}
                 WHERE event_id = (
-                    SELECT event_id
-                    FROM purchases
-                    WHERE purchase_id = ${data.purchaseId}
+                    SELECT event_id FROM purchases WHERE purchase_id = ${data.purchaseId}
                 )
             `;
+
             return refund;
         });
     }
