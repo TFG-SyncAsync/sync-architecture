@@ -1,4 +1,5 @@
 import type { ICreatePurchase, IPurchase } from "../models/purchase.model";
+import { DomainError } from "../errors/domain.error";
 import { randomUUID } from "node:crypto";
 import { sql } from "../db/connection";
 
@@ -87,7 +88,7 @@ export class PurchaseRepository {
             `;
 
             if (!event) {
-                throw new Error("Evento inexistente o entradas insuficientes");
+                throw new DomainError("Evento inexistente o entradas insuficientes", 409);
             }
             
             // Insertar el registro de la compra.
