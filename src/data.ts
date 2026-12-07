@@ -86,15 +86,17 @@ try {
     await sql.begin(async tx => {
 
         // Protección frente a duplicados
-        const [{ usersCount }] = await tx`
+        const usersResult = await tx`
             SELECT COUNT(*)::int AS "usersCount"
             FROM users
         `;
+        const usersCount = usersResult[0]?.usersCount ?? 0;
 
-        const [{ eventsCount }] = await tx`
+        const eventsResult = await tx`
             SELECT COUNT(*)::int AS "eventsCount"
             FROM events
         `;
+        const eventsCount = eventsResult[0]?.eventsCount ?? 0;
 
         if (usersCount > 0 || eventsCount > 0) {
 

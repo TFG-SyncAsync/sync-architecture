@@ -4,5 +4,5 @@
   "entryPointStrategy": "expand",
   "out": "docs/code",
   "name": "TFG · Plataforma de venta de entradas sinc",
-  "exclude": ["**/*.test.ts"]
+  "exclude": ["**/*.test.ts", "src/data.ts"]
 }

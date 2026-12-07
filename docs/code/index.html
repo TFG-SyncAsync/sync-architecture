@@ -17,7 +17,7 @@
 <li><a href="https://hono.dev">Hono</a>: framework HTTP</li>
 <li><a href="https://www.postgresql.org">PostgreSQL</a> con <a href="https://github.com/porsager/postgres">postgres.js</a></li>
 <li>Docker Compose para la base de datos</li>
-<li>Swagger UI (OpenAPI 3) y TypeDoc para la documentación</li>
+<li><a href="https://swagger.io/tools/swagger-ui/">Swagger UI</a> (OpenAPI 3) para el contrato HTTP y <a href="https://typedoc.org">TypeDoc</a> para la documentación del código</li>
 </ul>
 <h2 id="requisitos" class="tsd-anchor-link">Requisitos<a href="#requisitos" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h2>
 <ul>
@@ -30,7 +30,8 @@
 </code><button type="button">Copy</button></pre>
 
 <h3 id="2-configurar-el-entorno" class="tsd-anchor-link">2. Configurar el entorno<a href="#2-configurar-el-entorno" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h3>
-<p>Crea un archivo <code>.env</code> en la raíz (y un <code>.env.test</code> para los tests, apuntando a la base <code>ticketing_test</code>):</p>
+<p>Crea dos archivos en la raíz: <code>.env</code> (desarrollo) y <code>.env.test</code> (tests). Se diferencian en la base de datos y en que la documentación se desactiva en los tests.</p>
+<p><strong><code>.env</code></strong></p>
 <pre><code class="env">DB_USER=ticketing_user
 DB_PASSWORD=<tu_contraseña>
 DB_NAME=ticketing
@@ -38,12 +39,46 @@ DB_PORT=5432
 DATABASE_URL=postgresql://${DB_USER}:${DB_PASSWORD}@localhost:${DB_PORT}/${DB_NAME}
 
 PORT=3000
+ENABLE_DOCS=true
 </code><button type="button">Copy</button></pre>
 
-<blockquote>
-<p>Usa el puerto en el que tu contenedor publica PostgreSQL. Si la contraseña tiene caracteres especiales (<code>@ : / # ?</code>), deben codificarse en la URL.
-No subas los archivos <code>.env</code> al repositorio.</p>
-</blockquote>
+<p><strong><code>.env.test</code></strong></p>
+<pre><code class="env">DB_USER=ticketing_user
+DB_PASSWORD=<tu_contraseña>
+DB_NAME=ticketing_test
+DB_PORT=5432
+DATABASE_URL=postgresql://${DB_USER}:${DB_PASSWORD}@localhost:${DB_PORT}/${DB_NAME}
+
+PORT=3000
+ENABLE_DOCS=false
+</code><button type="button">Copy</button></pre>
+
+<table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>DB_USER</code>, <code>DB_PASSWORD</code>, <code>DB_NAME</code>, <code>DB_PORT</code></td>
+<td>Credenciales y puerto de PostgreSQL. <code>DB_PORT</code> debe ser el puerto que publica el contenedor en tu máquina.</td>
+</tr>
+<tr>
+<td><code>DATABASE_URL</code></td>
+<td>Cadena de conexión que usa la aplicación.</td>
+</tr>
+<tr>
+<td><code>PORT</code></td>
+<td>Puerto de la API.</td>
+</tr>
+<tr>
+<td><code>ENABLE_DOCS</code></td>
+<td><code>false</code> desactiva Swagger UI (útil en tests y en pruebas de carga). Si no se define, la documentación está activa.</td>
+</tr>
+</tbody>
+</table>
 <h3 id="3-iniciar-la-base-de-datos" class="tsd-anchor-link">3. Iniciar la base de datos<a href="#3-iniciar-la-base-de-datos" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <pre><code class="bash"><span class="hl-0">docker</span><span class="hl-1"> </span><span class="hl-2">compose</span><span class="hl-1"> </span><span class="hl-2">up</span><span class="hl-1"> </span><span class="hl-3">-d</span>
 </code><button type="button">Copy</button></pre>
@@ -52,12 +87,16 @@ No subas los archivos <code>.env</code> al repositorio.</p>
 <pre><code class="bash"><span class="hl-0">docker</span><span class="hl-1"> </span><span class="hl-2">exec</span><span class="hl-1"> </span><span class="hl-3">-it</span><span class="hl-1"> </span><span class="hl-2">sync-postgres</span><span class="hl-1"> </span><span class="hl-2">psql</span><span class="hl-1"> </span><span class="hl-3">-U</span><span class="hl-1"> </span><span class="hl-2">ticketing_user</span><span class="hl-1"> </span><span class="hl-3">-d</span><span class="hl-1"> </span><span class="hl-2">ticketing</span>
 </code><button type="button">Copy</button></pre>
 
+<p>Para que las tablas se creen en la base de datos, hay que hacer este comando</p>
+<pre><code class="bash"><span class="hl-0">bun</span><span class="hl-1"> </span><span class="hl-2">db-init-dev</span>
+</code><button type="button">Copy</button></pre>
+
 <h3 id="4-cargar-los-datos-iniciales" class="tsd-anchor-link">4. Cargar los datos iniciales<a href="#4-cargar-los-datos-iniciales" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h3>
-<pre><code class="bash"><span class="hl-0">bun</span><span class="hl-1"> </span><span class="hl-2">run</span><span class="hl-1"> </span><span class="hl-2">ingest</span>
+<pre><code class="bash"><span class="hl-0">bun</span><span class="hl-1"> </span><span class="hl-2">run</span><span class="hl-1"> </span><span class="hl-2">ingest-dev</span>
 </code><button type="button">Copy</button></pre>
 
 <h3 id="5-arrancar-la-api" class="tsd-anchor-link">5. Arrancar la API<a href="#5-arrancar-la-api" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h3>
-<pre><code class="bash"><span class="hl-0">bun</span><span class="hl-1"> </span><span class="hl-2">run</span><span class="hl-1"> </span><span class="hl-2">src/index.ts</span>
+<pre><code class="bash"><span class="hl-0">bun</span><span class="hl-1"> </span><span class="hl-2">run</span><span class="hl-1"> </span><span class="hl-2">src/app.ts</span>
 </code><button type="button">Copy</button></pre>
 
 <p>La API queda disponible en <code>http://localhost:3000</code>.</p>
@@ -86,44 +125,95 @@ No subas los archivos <code>.env</code> al repositorio.</p>
 </tr>
 </tbody>
 </table>
-<p><strong>Ejemplo: crear una compra</strong></p>
+<p><strong>Crear una compra</strong></p>
 <pre><code class="bash"><span class="hl-0">curl</span><span class="hl-1"> </span><span class="hl-3">-X</span><span class="hl-1"> </span><span class="hl-2">POST</span><span class="hl-1"> </span><span class="hl-2">http://localhost:3000/purchases</span><span class="hl-1"> </span><span class="hl-4">\</span><br/><span class="hl-1">  </span><span class="hl-3">-H</span><span class="hl-1"> </span><span class="hl-2">&quot;Content-Type: application/json&quot;</span><span class="hl-1"> </span><span class="hl-4">\</span><br/><span class="hl-1">  </span><span class="hl-3">-d</span><span class="hl-1"> </span><span class="hl-2">&#39;{&quot;userId&quot;: 1, &quot;eventId&quot;: 1, &quot;quantity&quot;: 2, &quot;totalAmount&quot;: 100}&#39;</span>
 </code><button type="button">Copy</button></pre>
 
-<p><strong>Ejemplo: reembolsar un ticket</strong></p>
+<p><strong>Reembolsar un ticket</strong></p>
 <pre><code class="bash"><span class="hl-0">curl</span><span class="hl-1"> </span><span class="hl-3">-X</span><span class="hl-1"> </span><span class="hl-2">POST</span><span class="hl-1"> </span><span class="hl-2">http://localhost:3000/refunds</span><span class="hl-1"> </span><span class="hl-4">\</span><br/><span class="hl-1">  </span><span class="hl-3">-H</span><span class="hl-1"> </span><span class="hl-2">&quot;Content-Type: application/json&quot;</span><span class="hl-1"> </span><span class="hl-4">\</span><br/><span class="hl-1">  </span><span class="hl-3">-d</span><span class="hl-1"> </span><span class="hl-2">&#39;{&quot;purchaseId&quot;: 1, &quot;amount&quot;: 50, &quot;details&quot;: [{&quot;ticketId&quot;: 1, &quot;refundedAmount&quot;: 50}]}&#39;</span>
 </code><button type="button">Copy</button></pre>
 
-<p>Los errores devuelven siempre el formato <code>{ &quot;error&quot;: &quot;mensaje&quot; }</code>. Los errores de negocio se mapean a 4xx (<code>400</code> validación, <code>404</code> recurso inexistente, <code>409</code> conflicto) y los fallos inesperados a <code>500</code>.</p>
+<p>Los errores devuelven siempre <code>{ &quot;error&quot;: &quot;mensaje&quot; }</code>: <code>400</code> para validación, <code>404</code> para recursos inexistentes, <code>409</code> para conflictos con el estado actual (sin entradas, ticket ya reembolsado) y <code>500</code> para fallos inesperados.</p>
+<p>Los importes (<code>totalAmount</code>, <code>amount</code>) se almacenan como <code>NUMERIC(10,2)</code> y PostgreSQL los devuelve como cadena (por ejemplo, <code>&quot;100.00&quot;</code>).</p>
 <h2 id="documentación" class="tsd-anchor-link">Documentación<a href="#documentación" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h2>
+<p>Hay dos documentaciones independientes:</p>
 <table>
 <thead>
 <tr>
-<th>Qué</th>
-<th>Dónde</th>
+<th>Qué documenta</th>
+<th>Herramienta</th>
+<th>Cómo se obtiene</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Contrato HTTP (Swagger UI)</td>
-<td><code>http://localhost:3000/api-docs</code></td>
-</tr>
-<tr>
-<td>Especificación OpenAPI</td>
-<td><code>docs/openapi.yaml</code></td>
+<td>Contrato HTTP (endpoints, esquemas, errores)</td>
+<td>Swagger UI</td>
+<td>Se sirve al arrancar la API</td>
 </tr>
 <tr>
 <td>Código (clases, métodos, interfaces)</td>
-<td><code>bun run doc</code> genera el sitio con TypeDoc en <code>docs/code</code></td>
+<td>TypeDoc</td>
+<td>Se genera con <code>bun run doc</code></td>
 </tr>
 </tbody>
 </table>
-<p>Para desactivar Swagger UI (por ejemplo, durante las pruebas de carga), arranca con <code>ENABLE_DOCS=false</code>.</p>
+<h3 id="contrato-de-la-api-swagger-ui" class="tsd-anchor-link">Contrato de la API (Swagger UI)<a href="#contrato-de-la-api-swagger-ui" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<p>La especificación se escribe a mano en <a href="docs/api/openapi.yaml"><code>docs/api/openapi.yaml</code></a>. No hay que generarla: con la API en marcha y <code>ENABLE_DOCS</code> distinto de <code>false</code>, abre:</p>
+<table>
+<thead>
+<tr>
+<th>URL</th>
+<th>Contenido</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="http://localhost:3000/api-docs">http://localhost:3000/api-docs</a></td>
+<td>Interfaz Swagger UI con <strong>Try it out</strong></td>
+</tr>
+<tr>
+<td><a href="http://localhost:3000/openapi.json">http://localhost:3000/openapi.json</a></td>
+<td>Especificación en JSON</td>
+</tr>
+</tbody>
+</table>
+<p>Si editas el YAML, reinicia la API: se lee una sola vez al arrancar. Para usar <strong>Try it out</strong> necesitas la base de datos levantada y los datos cargados, porque ejecuta peticiones reales.</p>
+<h3 id="documentación-del-código-typedoc" class="tsd-anchor-link">Documentación del código (TypeDoc)<a href="#documentación-del-código-typedoc" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<pre><code class="bash"><span class="hl-0">bun</span><span class="hl-1"> </span><span class="hl-2">run</span><span class="hl-1"> </span><span class="hl-2">doc</span><span class="hl-1">          </span><span class="hl-5"># genera el sitio HTML en docs/code</span>
+</code><button type="button">Copy</button></pre>
+
+<p>También puedes abrir <code>docs/code/index.html</code> directamente, aunque la búsqueda funciona mejor con el servidor.</p>
 <h2 id="tests" class="tsd-anchor-link">Tests<a href="#tests" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h2>
+<p>Los tests usan la base de datos <strong><code>ticketing_test</code></strong> (configurada en <code>.env.test</code>), separada de la de desarrollo, y se niegan a ejecutarse contra cualquier base cuyo nombre no termine en <code>_test</code>.</p>
+<h3 id="preparar-la-base-de-datos-de-test-solo-la-primera-vez" class="tsd-anchor-link">Preparar la base de datos de test (solo la primera vez)<a href="#preparar-la-base-de-datos-de-test-solo-la-primera-vez" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ol>
+<li><strong>Levanta PostgreSQL</strong> si no lo está:</li>
+</ol>
+<pre><code class="bash"><span class="hl-0">docker</span><span class="hl-1"> </span><span class="hl-2">compose</span><span class="hl-1"> </span><span class="hl-2">up</span><span class="hl-1"> </span><span class="hl-3">-d</span>
+</code><button type="button">Copy</button></pre>
+
+<ol start="2">
+<li><strong>Crea la base de datos de test</strong> dentro del mismo contenedor:</li>
+</ol>
+<pre><code class="bash"><span class="hl-0">docker</span><span class="hl-1"> </span><span class="hl-2">exec</span><span class="hl-1"> </span><span class="hl-3">-it</span><span class="hl-1"> </span><span class="hl-2">sync-postgres</span><span class="hl-1"> </span><span class="hl-2">psql</span><span class="hl-1"> </span><span class="hl-3">-U</span><span class="hl-1"> </span><span class="hl-2">ticketing_user</span><span class="hl-1"> </span><span class="hl-3">-d</span><span class="hl-1"> </span><span class="hl-2">ticketing</span><span class="hl-1"> </span><span class="hl-3">-c</span><span class="hl-1"> </span><span class="hl-2">&quot;CREATE DATABASE ticketing_test;&quot;</span>
+</code><button type="button">Copy</button></pre>
+
+<p>Si el usuario no tiene permiso para crear bases de datos, hazlo con el superusuario (normalmente <code>postgres</code>) y concede la propiedad:</p>
+<pre><code class="bash"><span class="hl-0">docker</span><span class="hl-1"> </span><span class="hl-2">exec</span><span class="hl-1"> </span><span class="hl-3">-it</span><span class="hl-1"> </span><span class="hl-2">sync-postgres</span><span class="hl-1"> </span><span class="hl-2">psql</span><span class="hl-1"> </span><span class="hl-3">-U</span><span class="hl-1"> </span><span class="hl-2">postgres</span><span class="hl-1"> </span><span class="hl-3">-c</span><span class="hl-1"> </span><span class="hl-2">&quot;CREATE DATABASE ticketing_test;&quot;</span>
+</code><button type="button">Copy</button></pre>
+
+<ol start="3">
+<li><strong>Crea las tablas y carga los datos de test:</strong></li>
+</ol>
+<pre><code class="bash"><span class="hl-0">bun</span><span class="hl-1"> </span><span class="hl-2">run</span><span class="hl-1"> </span><span class="hl-2">db-init-test</span><br/><span class="hl-0">bun</span><span class="hl-1"> </span><span class="hl-2">run</span><span class="hl-1"> </span><span class="hl-2">ingest-test</span>
+</code><button type="button">Copy</button></pre>
+
+<p>Este comando debe leer <code>.env.test</code> y no <code>.env</code>, o inicializaría la base equivocada.</p>
+<h3 id="ejecutar-los-tests" class="tsd-anchor-link">Ejecutar los tests<a href="#ejecutar-los-tests" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <pre><code class="bash"><span class="hl-0">bun</span><span class="hl-1"> </span><span class="hl-2">test</span>
 </code><button type="button">Copy</button></pre>
 
-<p>Los tests usan la base de datos <strong><code>ticketing_test</code></strong> (configurada en <code>.env.test</code>) y se niegan a ejecutarse contra cualquier base cuyo nombre no termine en <code>_test</code>.</p>
 <table>
 <thead>
 <tr>
@@ -150,12 +240,19 @@ No subas los archivos <code>.env</code> al repositorio.</p>
 </tr>
 <tr>
 <td>Rutas</td>
-<td>Integración HTTP, incluido flujo compra → reembolso</td>
+<td>Integración HTTP, incluido el flujo compra → reembolso</td>
 <td><code>test/routes</code></td>
+</tr>
+<tr>
+<td>Contrato</td>
+<td>Valida las respuestas reales contra <code>docs/api/openapi.yaml</code></td>
+<td><code>test/contract</code></td>
 </tr>
 </tbody>
 </table>
-<h2 id="desarrollo" class="tsd-anchor-link">Desarrollo<a href="#desarrollo" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h2>
+<p>El test de contrato evita que la documentación se desincronice del código: si cambia el formato de una respuesta y no se actualiza el YAML, falla.</p>
+<p>Para ejecutar solo una capa: <code>bun test test/repositories</code>.</p>
+<h2 id="comandos-más-relevantes" class="tsd-anchor-link">Comandos más relevantes<a href="#comandos-más-relevantes" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h2>
 <table>
 <thead>
 <tr>
@@ -165,20 +262,20 @@ No subas los archivos <code>.env</code> al repositorio.</p>
 </thead>
 <tbody>
 <tr>
+<td><code>bun run src/app.ts</code></td>
+<td>Arranca la API</td>
+</tr>
+<tr>
+<td><code>bun test</code></td>
+<td>Ejecuta todos los tests</td>
+</tr>
+<tr>
 <td><code>bun check</code></td>
 <td>Comprobación de tipos</td>
 </tr>
 <tr>
-<td><code>bun fmt</code></td>
-<td>Formatea el código</td>
-</tr>
-<tr>
-<td><code>bun test</code></td>
-<td>Ejecuta los tests</td>
-</tr>
-<tr>
 <td><code>bun run doc</code></td>
-<td>Genera la documentación del código</td>
+<td>Genera la documentación del código en <code>docs/code</code></td>
 </tr>
 </tbody>
 </table>
@@ -190,20 +287,27 @@ No subas los archivos <code>.env</code> al repositorio.</p>
 ├── models/         Interfaces y tipos del dominio
 ├── errors/         DomainError y gestión de errores HTTP
 ├── db/             Conexión a la base de datos
-└── app.ts          Rutas de la aplicación
-test/               Tests por capa y utilidades compartidas
-docs/               Especificación OpenAPI y documentación generada
+└── app.ts          Rutas y documentación de la aplicación
+test/
+├── controllers/
+├── services/
+├── repositories/
+├── routes/
+├── contract/
+└── helpers/        Utilidades compartidas (datos de prueba y limpieza)
+docs/
+├── api/            Especificación OpenAPI (escrita a mano)
+└── code/           Documentación del código (generada por TypeDoc)
 </code><button type="button">Copy</button></pre>
 
 <h2 id="decisiones-de-diseño" class="tsd-anchor-link">Decisiones de diseño<a href="#decisiones-de-diseño" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h2>
 <ul>
 <li><strong>Transacciones:</strong> la compra y el reembolso son operaciones atómicas. Si falla un paso, se revierte todo.</li>
 <li><strong>Control de aforo:</strong> el <code>UPDATE ... WHERE available_tickets &gt;= N</code> es atómico, por lo que dos compras simultáneas no pueden vender de más.</li>
-<li><strong>Reembolsos concurrentes:</strong> se bloquea la compra con <code>SELECT ... FOR UPDATE</code> y solo se reembolsan tickets de esa compra en estado <code>VALID</code>, de modo que ni se reembolsa dos veces el mismo ticket ni el estado final de la compra queda incorrecto.</li>
+<li><strong>Reembolsos concurrentes:</strong> se bloquea la compra con <code>SELECT ... FOR UPDATE</code> y solo se reembolsan tickets de esa compra en estado <code>VALID</code>. Así no se reembolsa dos veces el mismo ticket y el estado final de la compra es siempre correcto.</li>
 <li><strong><code>DomainError</code>:</strong> distingue los errores de negocio (4xx) de los fallos del sistema (5xx), lo que permite medir con fiabilidad la tasa de errores en los experimentos.</li>
+<li><strong>Documentación desactivable:</strong> <code>ENABLE_DOCS=false</code> evita que Swagger UI consuma recursos durante las pruebas de carga.</li>
 </ul>
-<h2 id="licencia" class="tsd-anchor-link">Licencia<a href="#licencia" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h2>
-<p>Proyecto académico. Añade aquí la licencia que corresponda.</p>
 </div></div>
 <div class="col-sidebar">
 <div class="page-menu">
@@ -233,11 +337,18 @@ docs/               Especificación OpenAPI y documentación generada
 <li><a href="#5-arrancar-la-api"><span>5. <wbr/>Arrancar la <wbr/>API</span></a></li></ul></li>
 <li><a href="#api"><span>API</span></a></li>
 <li><a href="#documentación"><span>Documentación</span></a></li>
+<li>
+<ul>
+<li><a href="#contrato-de-la-api-swagger-ui"><span>Contrato de la <wbr/>API (<wbr/>Swagger <wbr/>UI)</span></a></li>
+<li><a href="#documentación-del-código-typedoc"><span>Documentación del código (<wbr/>Type<wbr/>Doc)</span></a></li></ul></li>
 <li><a href="#tests"><span>Tests</span></a></li>
-<li><a href="#desarrollo"><span>Desarrollo</span></a></li>
+<li>
+<ul>
+<li><a href="#preparar-la-base-de-datos-de-test-solo-la-primera-vez"><span>Preparar la base de datos de test (solo la primera vez)</span></a></li>
+<li><a href="#ejecutar-los-tests"><span>Ejecutar los tests</span></a></li></ul></li>
+<li><a href="#comandos-más-relevantes"><span>Comandos más relevantes</span></a></li>
 <li><a href="#estructura-del-proyecto"><span>Estructura del proyecto</span></a></li>
-<li><a href="#decisiones-de-diseño"><span>Decisiones de diseño</span></a></li>
-<li><a href="#licencia"><span>Licencia</span></a></li></ul></div></details></div>
+<li><a href="#decisiones-de-diseño"><span>Decisiones de diseño</span></a></li></ul></div></details></div>
 <div class="site-menu">
 <nav class="tsd-navigation"><a href="modules.html">TFG · Plataforma de venta de entradas sinc</a>
 <ul class="tsd-small-nested-navigation" id="tsd-nav-container">
