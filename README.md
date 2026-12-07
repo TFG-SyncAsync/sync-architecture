@@ -206,17 +206,14 @@ El test de contrato evita que la documentación se desincronice del código: si 
 
 Para ejecutar solo una capa: `bun test test/repositories`.
 
-## Comandos
+## Comandos más relevantes
 
 | Comando | Descripción |
 |---|---|
-| `bun run src/index.ts` | Arranca la API |
-| `bun run ingest` | Inicializa las tablas con datos |
+| `bun run src/app.ts` | Arranca la API |
 | `bun test` | Ejecuta todos los tests |
 | `bun check` | Comprobación de tipos |
-| `bun fmt` | Formatea el código |
 | `bun run doc` | Genera la documentación del código en `docs/code` |
-| `bun run doc:serve` | Sirve la documentación del código |
 
 ## Estructura del proyecto
 
