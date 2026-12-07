@@ -1,0 +1,375 @@
+openapi: 3.0.3
+info:
+  title: API de venta de entradas (arquitectura síncrona)
+  version: 1.0.0
+  description: |
+    API del TFG para comparar arquitecturas síncrona y asíncrona.
+
+    En esta versión la respuesta se envía **después** de persistir los datos en la base de datos:
+    un `201` implica que la operación ya está confirmada.
+
+    ## Formato de errores
+    Todos los errores devuelven `{ "error": "mensaje" }`.
+
+    | Código | Significado |
+    |---|---|
+    | `400` | Datos de entrada inválidos |
+    | `404` | Recurso inexistente |
+    | `409` | Conflicto con el estado actual (sin entradas, ticket ya reembolsado...) |
+    | `500` | Fallo inesperado del servidor |
+servers:
+  - url: http://localhost:3000
+    description: Entorno local
+tags:
+  - name: Compras
+    description: Alta de compras y generación de tickets
+  - name: Reembolsos
+    description: Reembolsos totales o parciales de tickets
+
+paths:
+  /purchases:
+    post:
+      operationId: createPurchase
+      summary: Registra una compra
+      description: |
+        Descuenta las entradas del evento, registra la compra y genera un ticket por entrada,
+        todo en **una única transacción**. Si falla cualquier paso, no se persiste nada.
+
+        Dos compras simultáneas del mismo evento nunca pueden vender más entradas de las
+        disponibles: la segunda recibe un `409`.
+      tags: [Compras]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CreatePurchase'
+            example:
+              userId: 1
+              eventId: 12
+              quantity: 2
+              totalAmount: 100
+      responses:
+        '201':
+          description: Compra creada y persistida
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Purchase'
+        '400':
+          description: Datos de entrada inválidos
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+              examples:
+                invalidBody:
+                  summary: Cuerpo no es un JSON válido
+                  value:
+                    error: El cuerpo de la petición debe ser un JSON válido
+                invalidIntegers:
+                  summary: Identificadores o cantidad no enteros
+                  value:
+                    error: userId, eventId y quantity deben ser enteros
+                invalidAmount:
+                  summary: Importe no numérico
+                  value:
+                    error: totalAmount debe ser un número
+                invalidQuantity:
+                  summary: Cantidad no positiva
+                  value:
+                    error: La cantidad debe ser positiva
+                negativeAmount:
+                  summary: Importe negativo
+                  value:
+                    error: El importe no puede ser negativo
+        '409':
+          description: El evento no existe o no hay entradas suficientes
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+              example:
+                error: Evento inexistente o entradas insuficientes
+        '500':
+          $ref: '#/components/responses/InternalServerError'
+
+  /refunds:
+    post:
+      operationId: createRefund
+      summary: Registra un reembolso
+      description: |
+        Reembolsa uno o varios tickets de una compra. En **una única transacción**:
+
+        1. Bloquea la compra (los reembolsos simultáneos de una misma compra se serializan).
+        2. Marca los tickets como `REFUNDED`, solo si pertenecen a la compra y siguen `VALID`.
+        3. Registra el reembolso (estado `APPROVED`) y sus detalles.
+        4. Actualiza el estado de la compra: `REFUNDED` si ya no quedan tickets válidos,
+           `PARTIALLY_REFUNDED` en caso contrario.
+        5. Devuelve las entradas al aforo del evento.
+
+        El importe total debe coincidir con la suma de los importes por ticket
+        (la comparación se hace en céntimos).
+      tags: [Reembolsos]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CreateRefund'
+            examples:
+              partial:
+                summary: Reembolso parcial (un ticket)
+                value:
+                  purchaseId: 55
+                  amount: 50
+                  details:
+                    - ticketId: 101
+                      refundedAmount: 50
+              total:
+                summary: Reembolso total (dos tickets)
+                value:
+                  purchaseId: 55
+                  amount: 100
+                  details:
+                    - ticketId: 101
+                      refundedAmount: 50
+                    - ticketId: 102
+                      refundedAmount: 50
+      responses:
+        '201':
+          description: Reembolso creado y aprobado
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Refund'
+        '400':
+          description: Datos de entrada inválidos
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+              examples:
+                invalidBody:
+                  summary: Cuerpo no es un JSON válido
+                  value:
+                    error: El cuerpo de la petición debe ser un JSON válido
+                invalidPurchaseId:
+                  summary: purchaseId no entero
+                  value:
+                    error: purchaseId debe ser un entero
+                invalidAmount:
+                  summary: amount no numérico
+                  value:
+                    error: amount debe ser un número
+                invalidDetails:
+                  summary: details no es un array
+                  value:
+                    error: details debe ser un array
+                emptyDetails:
+                  summary: Lista de tickets vacía
+                  value:
+                    error: Debe indicar al menos un ticket para reembolsar
+                duplicatedTickets:
+                  summary: Tickets duplicados
+                  value:
+                    error: No se pueden incluir tickets duplicados
+                invalidTicketId:
+                  summary: Identificador de ticket no válido
+                  value:
+                    error: El identificador del ticket no es válido
+                invalidRefundAmount:
+                  summary: Importe del reembolso no positivo
+                  value:
+                    error: El importe del reembolso debe ser mayor que cero
+                invalidTicketAmount:
+                  summary: Importe de un ticket no positivo
+                  value:
+                    error: El importe de cada ticket debe ser mayor que cero
+                amountMismatch:
+                  summary: La suma no coincide con el total
+                  value:
+                    error: El importe total no coincide con los importes de los tickets
+        '404':
+          description: La compra no existe
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+              example:
+                error: La compra no existe
+        '409':
+          description: |
+            Algún ticket no existe, no pertenece a la compra o ya fue reembolsado.
+            No se aplica ningún cambio (rollback completo).
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+              example:
+                error: Algún ticket no pertenece a la compra o ya fue reembolsado
+        '500':
+          $ref: '#/components/responses/InternalServerError'
+
+components:
+  responses:
+    InternalServerError:
+      description: Error interno del servidor
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/ErrorResponse'
+          example:
+            error: Error interno del servidor
+
+  schemas:
+    CreatePurchase:
+      type: object
+      required: [userId, eventId, quantity, totalAmount]
+      properties:
+        userId:
+          type: integer
+          example: 1
+          description: Identificador del usuario comprador. Debe existir.
+        eventId:
+          type: integer
+          example: 12
+          description: Identificador del evento
+        quantity:
+          type: integer
+          minimum: 1
+          example: 2
+          description: Número de entradas a comprar (se genera un ticket por entrada)
+        totalAmount:
+          type: number
+          minimum: 0
+          maximum: 99999999.99
+          example: 100
+          description: Importe total de la compra (máximo 2 decimales; `NUMERIC(10,2)` en base de datos)
+
+    Ticket:
+      type: object
+      properties:
+        ticketId:
+          type: integer
+          example: 101
+        purchaseId:
+          type: integer
+          example: 55
+        ticketCode:
+          type: string
+          format: uuid
+          example: 3f0c1c5e-8a4b-4e1d-9d57-2b1f6a9c7e10
+          description: Código único del ticket
+
+    Purchase:
+      type: object
+      properties:
+        purchaseId:
+          type: integer
+          example: 55
+        userId:
+          type: integer
+          example: 1
+        eventId:
+          type: integer
+          example: 12
+        quantity:
+          type: integer
+          example: 2
+        purchaseDate:
+          type: string
+          format: date-time
+          example: '2026-12-07T17:46:52.171Z'
+        totalAmount:
+          type: string
+          pattern: '^\d+\.\d{2}$'
+          example: '100.00'
+          description: |
+            Importe total. Se devuelve como cadena con dos decimales porque PostgreSQL
+            envía las columnas `NUMERIC` como texto para no perder precisión.
+        status:
+          type: string
+          enum: [CONFIRMED, PARTIALLY_REFUNDED, REFUNDED]
+          example: CONFIRMED
+          description: Una compra recién creada siempre está `CONFIRMED`
+        tickets:
+          type: array
+          description: Tickets generados (todos nacen en estado `VALID`)
+          items:
+            $ref: '#/components/schemas/Ticket'
+
+    RefundDetail:
+      type: object
+      required: [ticketId, refundedAmount]
+      properties:
+        ticketId:
+          type: integer
+          minimum: 1
+          example: 101
+          description: Ticket a reembolsar. No puede repetirse dentro de la petición.
+        refundedAmount:
+          type: number
+          minimum: 0.01
+          maximum: 99999999.99
+          example: 50
+          description: Importe reembolsado por este ticket (mayor que cero)
+
+    CreateRefund:
+      type: object
+      required: [purchaseId, amount, details]
+      properties:
+        purchaseId:
+          type: integer
+          example: 55
+          description: Compra a la que pertenecen todos los tickets
+        amount:
+          type: number
+          minimum: 0.01
+          maximum: 99999999.99
+          example: 50
+          description: Importe total del reembolso. Debe coincidir con la suma de `details`.
+        details:
+          type: array
+          minItems: 1
+          description: Tickets que se reembolsan, cada uno con su importe
+          items:
+            $ref: '#/components/schemas/RefundDetail'
+
+    Refund:
+      type: object
+      properties:
+        refundId:
+          type: integer
+          example: 7
+        purchaseId:
+          type: integer
+          example: 55
+        requestedAt:
+          type: string
+          format: date-time
+          example: '2026-12-07T17:50:00.000Z'
+        resolvedAt:
+          type: string
+          format: date-time
+          nullable: true
+          example: '2026-12-07T17:50:00.000Z'
+          description: Fecha de resolución. Un reembolso creado por esta API se aprueba al instante.
+        amount:
+          type: string
+          pattern: '^\d+\.\d{2}$'
+          example: '50.00'
+          description: Importe reembolsado (cadena con dos decimales, por ser `NUMERIC`)
+        status:
+          type: string
+          enum: [APPROVED, REJECTED]
+          example: APPROVED
+          description: La base de datos solo admite `APPROVED` y `REJECTED`. Esta API siempre crea `APPROVED`.
+
+    ErrorResponse:
+      type: object
+      required: [error]
+      properties:
+        error:
+          type: string
+          example: Evento inexistente o entradas insuficientes
