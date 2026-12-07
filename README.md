@@ -180,13 +180,7 @@ bun run db-init-test
 bun run ingest-test
 ```
  
-Este comando debe leer `.env.test` y no `.env`, o inicializaría la base equivocada. Define el script así en `package.json`:
- 
-```json
-"ingest-test": "bun --env-file=.env.test run <ruta-del-script-de-ingest>"
-```
- 
-Sustituye `<ruta-del-script-de-ingest>` por la del script que usa `ingest`.
+Este comando debe leer `.env.test` y no `.env`, o inicializaría la base equivocada.
  
 ### Ejecutar los tests
 
