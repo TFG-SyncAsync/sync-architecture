@@ -2,7 +2,7 @@
 {
   "entryPoints": ["src"],
   "entryPointStrategy": "expand",
-  "out": "docs/code",
+  "out": "docs/",
   "name": "TFG · Plataforma de venta de entradas sinc",
   "exclude": ["**/*.test.ts"]
 }

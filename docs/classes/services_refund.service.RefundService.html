@@ -1,4 +1,4 @@
-<!DOCTYPE html><html class="default" lang="en" data-base="../"><head><meta charset="utf-8"/><meta http-equiv="x-ua-compatible" content="IE=edge"/><title>PurchaseService | TFG · Plataforma de venta de entradas sinc</title><meta name="description" content="Documentation for TFG · Plataforma de venta de entradas sinc"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="stylesheet" href="../assets/style.css"/><link rel="stylesheet" href="../assets/highlight.css"/><script defer src="../assets/main.js"></script><script async src="../assets/icons.js" id="tsd-icons-script"></script><script async src="../assets/search.js" id="tsd-search-script"></script><script async src="../assets/navigation.js" id="tsd-nav-script"></script></head><body><script>document.documentElement.dataset.theme = localStorage.getItem("tsd-theme") || "os";document.body.style.display="none";setTimeout(() => window.app?app.showPage():document.body.style.removeProperty("display"),500)</script><header class="tsd-page-toolbar">
+<!DOCTYPE html><html class="default" lang="en" data-base="../"><head><meta charset="utf-8"/><meta http-equiv="x-ua-compatible" content="IE=edge"/><title>RefundService | TFG · Plataforma de venta de entradas sinc</title><meta name="description" content="Documentation for TFG · Plataforma de venta de entradas sinc"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="stylesheet" href="../assets/style.css"/><link rel="stylesheet" href="../assets/highlight.css"/><script defer src="../assets/main.js"></script><script async src="../assets/icons.js" id="tsd-icons-script"></script><script async src="../assets/search.js" id="tsd-search-script"></script><script async src="../assets/navigation.js" id="tsd-nav-script"></script></head><body><script>document.documentElement.dataset.theme = localStorage.getItem("tsd-theme") || "os";document.body.style.display="none";setTimeout(() => window.app?app.showPage():document.body.style.removeProperty("display"),500)</script><header class="tsd-page-toolbar">
 <div class="tsd-toolbar-contents container"><a href="../index.html" class="title">TFG · Plataforma de venta de entradas sinc</a>
 <div id="tsd-toolbar-links"></div><button id="tsd-search-trigger" class="tsd-widget" aria-label="Search"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-search"></use></svg></button><dialog id="tsd-search" aria-label="Search"><input role="combobox" id="tsd-search-input" aria-controls="tsd-search-results" aria-autocomplete="list" aria-expanded="true" autocapitalize="off" autocomplete="off" placeholder="Search the docs" maxLength="100"/>
 <ul role="listbox" id="tsd-search-results"></ul>
@@ -8,14 +8,17 @@
 <div class="col-content">
 <div class="tsd-page-title">
 <ul class="tsd-breadcrumb" aria-label="Breadcrumb">
-<li><a href="../modules/services_purchase.service.html">services/purchase.service</a></li>
-<li><a href="" aria-current="page">PurchaseService</a></li></ul>
-<h1>Class PurchaseService</h1></div>
+<li><a href="../modules/services_refund.service.html">services/refund.service</a></li>
+<li><a href="" aria-current="page">RefundService</a></li></ul>
+<h1>Class RefundService</h1></div>
 <section class="tsd-panel tsd-comment">
-<div class="tsd-comment tsd-typography"><p>Servicio encargado de gestionar la lógica de negocio relacionada con las compras.</p>
+<div class="tsd-comment tsd-typography"><p>Servicio con la lógica de negocio de los reembolsos.</p>
+<p>Se encarga de validar los datos recibidos antes de delegar en el
+repositorio la persistencia en base de datos. Todas las validaciones
+lanzan un DomainError con un mensaje descriptivo si los datos no son correctos.</p>
 </div></section><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/TFG-SyncAsync/sync-architecture/blob/f792d1143e7dc0f374fd27ccf50d8c6e3b71dd16/src/services/purchase.service.ts#L8">src/services/purchase.service.ts:8</a></li></ul></aside>
+<li>Defined in <a href="https://github.com/TFG-SyncAsync/sync-architecture/blob/c36dd37d127055792f86e77adf84daf601e7643b/src/services/refund.service.ts#L12">src/services/refund.service.ts:12</a></li></ul></aside>
 <section class="tsd-panel-group tsd-index-group">
 <section class="tsd-panel tsd-index-panel">
 <details class="tsd-index-content tsd-accordion" open><summary class="tsd-accordion-summary tsd-index-summary"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>
@@ -27,7 +30,7 @@
 </div></section>
 <section class="tsd-index-section">
 <h3 class="tsd-index-heading tsd-anchor-link" id="methods">Methods<a href="#methods" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
-<div class="tsd-index-list"><a href="#createpurchase" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>create<wbr/>Purchase</span></a>
+<div class="tsd-index-list"><a href="#createrefund" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>create<wbr/>Refund</span></a>
 </div></section></div></details></section></section>
 <details class="tsd-panel-group tsd-member-group tsd-accordion" open><summary class="tsd-accordion-summary" data-key="section-Constructors"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>
 <h2 class="tsd-anchor-link" id="constructors-1">Constructors<a href="#constructors-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h2></summary>
@@ -36,40 +39,45 @@
 <h3 class="tsd-anchor-link" id="constructor"><span>constructor</span><a href="#constructor" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
 <li class="">
-<div class="tsd-signature tsd-anchor-link" id="constructorpurchaseservice"><span class="tsd-signature-keyword">new</span> <span class="tsd-kind-constructor-signature">PurchaseService</span><span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">purchaseRepository</span><span class="tsd-signature-symbol">:</span> <a href="repositories_purchase.repository.PurchaseRepository.html" class="tsd-signature-type tsd-kind-class">PurchaseRepository</a><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <a href="" class="tsd-signature-type tsd-kind-class">PurchaseService</a><a href="#constructorpurchaseservice" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-signature tsd-anchor-link" id="constructorrefundservice"><span class="tsd-signature-keyword">new</span> <span class="tsd-kind-constructor-signature">RefundService</span><span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">refundRepository</span><span class="tsd-signature-symbol">:</span> <a href="repositories_refund.repository.RefundRepository.html" class="tsd-signature-type tsd-kind-class">RefundRepository</a><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <a href="" class="tsd-signature-type tsd-kind-class">RefundService</a><a href="#constructorrefundservice" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
 <div class="tsd-description">
-<div class="tsd-comment tsd-typography"><p>Inicializa una nueva instancia del servicio de compras.</p>
-</div>
 <div class="tsd-parameters">
 <h4 class="tsd-parameters-title">Parameters</h4>
 <ul class="tsd-parameter-list">
-<li><span><span class="tsd-kind-parameter">purchaseRepository</span>: <a href="repositories_purchase.repository.PurchaseRepository.html" class="tsd-signature-type tsd-kind-class">PurchaseRepository</a></span>
-<div class="tsd-comment tsd-typography"><p>Repositorio utilizado para las operaciones de persistencia de compras.</p>
-</div></li></ul></div>
-<h4 class="tsd-returns-title">Returns <a href="" class="tsd-signature-type tsd-kind-class">PurchaseService</a></h4><aside class="tsd-sources">
+<li><span><span class="tsd-kind-parameter">refundRepository</span>: <a href="repositories_refund.repository.RefundRepository.html" class="tsd-signature-type tsd-kind-class">RefundRepository</a></span></li></ul></div>
+<h4 class="tsd-returns-title">Returns <a href="" class="tsd-signature-type tsd-kind-class">RefundService</a></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/TFG-SyncAsync/sync-architecture/blob/f792d1143e7dc0f374fd27ccf50d8c6e3b71dd16/src/services/purchase.service.ts#L13">src/services/purchase.service.ts:13</a></li></ul></aside></div></li></ul></section></section></details>
+<li>Defined in <a href="https://github.com/TFG-SyncAsync/sync-architecture/blob/c36dd37d127055792f86e77adf84daf601e7643b/src/services/refund.service.ts#L16">src/services/refund.service.ts:16</a></li></ul></aside></div></li></ul></section></section></details>
 <details class="tsd-panel-group tsd-member-group tsd-accordion" open><summary class="tsd-accordion-summary" data-key="section-Methods"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>
 <h2 class="tsd-anchor-link" id="methods-1">Methods<a href="#methods-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h2></summary>
 <section>
 <section class="tsd-panel tsd-member">
-<h3 class="tsd-anchor-link" id="createpurchase"><span>create<wbr/>Purchase</span><a href="#createpurchase" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<h3 class="tsd-anchor-link" id="createrefund"><span>create<wbr/>Refund</span><a href="#createrefund" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
 <li class="">
-<div class="tsd-signature tsd-anchor-link" id="createpurchase-1"><span class="tsd-kind-call-signature">createPurchase</span><span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">data</span><span class="tsd-signature-symbol">:</span> <a href="../interfaces/models_purchase.model.ICreatePurchase.html" class="tsd-signature-type tsd-kind-interface">ICreatePurchase</a><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/models_purchase.model.ICreatePurchase.html" class="tsd-signature-type tsd-kind-interface">ICreatePurchase</a><span class="tsd-signature-symbol">&gt;</span><a href="#createpurchase-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-signature tsd-anchor-link" id="createrefund-1"><span class="tsd-kind-call-signature">createRefund</span><span class="tsd-signature-symbol">(</span><br/>    <span class="tsd-kind-parameter">data</span><span class="tsd-signature-symbol">:</span> <a href="../interfaces/models_refund.model.ICreateRefund.html" class="tsd-signature-type tsd-kind-interface">ICreateRefund</a><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">details</span><span class="tsd-signature-symbol">:</span> <a href="../interfaces/models_refund.model.ICreateRefundDetail.html" class="tsd-signature-type tsd-kind-interface">ICreateRefundDetail</a><span class="tsd-signature-symbol">[]</span><span class="tsd-signature-symbol">,</span><br/><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/models_refund.model.IRefund.html" class="tsd-signature-type tsd-kind-interface">IRefund</a><span class="tsd-signature-symbol">&gt;</span><a href="#createrefund-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
 <div class="tsd-description">
-<div class="tsd-comment tsd-typography"><p>Valida los datos de entrada y registra una nueva compra en el sistema.</p>
+<div class="tsd-comment tsd-typography"><p>Crea un reembolso con sus tickets asociados.
+Ejecuta las validaciones en orden (detalles, identificadores e importes)
+y, si todas pasan, guarda el reembolso a través del repositorio.</p>
 </div>
 <div class="tsd-parameters">
 <h4 class="tsd-parameters-title">Parameters</h4>
 <ul class="tsd-parameter-list">
-<li><span><span class="tsd-kind-parameter">data</span>: <a href="../interfaces/models_purchase.model.ICreatePurchase.html" class="tsd-signature-type tsd-kind-interface">ICreatePurchase</a></span>
-<div class="tsd-comment tsd-typography"><p>Objeto con los datos necesarios para crear la compra.</p>
+<li><span><span class="tsd-kind-parameter">data</span>: <a href="../interfaces/models_refund.model.ICreateRefund.html" class="tsd-signature-type tsd-kind-interface">ICreateRefund</a></span>
+<div class="tsd-comment tsd-typography"><p>Datos generales del reembolso (incluido el importe total).</p>
+</div></li>
+<li><span><span class="tsd-kind-parameter">details</span>: <a href="../interfaces/models_refund.model.ICreateRefundDetail.html" class="tsd-signature-type tsd-kind-interface">ICreateRefundDetail</a><span class="tsd-signature-symbol">[]</span></span>
+<div class="tsd-comment tsd-typography"><p>Tickets que se reembolsan, cada uno con su importe.</p>
 </div></li></ul></div>
-<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/models_purchase.model.ICreatePurchase.html" class="tsd-signature-type tsd-kind-interface">ICreatePurchase</a><span class="tsd-signature-symbol">&gt;</span></h4><p>Promesa que se resuelve con la compra creada y persistida.</p>
-<aside class="tsd-sources">
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/models_refund.model.IRefund.html" class="tsd-signature-type tsd-kind-interface">IRefund</a><span class="tsd-signature-symbol">&gt;</span></h4><p>El reembolso creado.</p>
+
+<div class="tsd-comment tsd-typography">
+<div class="tsd-tag-throws">
+<h4 class="tsd-anchor-link" id="throws">Throws<a href="#throws" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h4><p>DomainError si alguna validación falla.</p>
+</div></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/TFG-SyncAsync/sync-architecture/blob/f792d1143e7dc0f374fd27ccf50d8c6e3b71dd16/src/services/purchase.service.ts#L20">src/services/purchase.service.ts:20</a></li></ul></aside></div></li></ul></section></section></details></div>
+<li>Defined in <a href="https://github.com/TFG-SyncAsync/sync-architecture/blob/c36dd37d127055792f86e77adf84daf601e7643b/src/services/refund.service.ts#L28">src/services/refund.service.ts:28</a></li></ul></aside></div></li></ul></section></section></details></div>
 <div class="col-sidebar">
 <div class="page-menu">
 <div class="tsd-navigation settings">
@@ -88,7 +96,7 @@
 <details open class="tsd-accordion tsd-page-navigation-section"><summary class="tsd-accordion-summary" data-key="section-Constructors"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>Constructors</summary>
 <div><a href="#constructor"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Constructor"><use href="../assets/icons.svg#icon-512"></use></svg><span>constructor</span></a></div></details>
 <details open class="tsd-accordion tsd-page-navigation-section"><summary class="tsd-accordion-summary" data-key="section-Methods"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>Methods</summary>
-<div><a href="#createpurchase"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>create<wbr/>Purchase</span></a></div></details></div></details></div>
+<div><a href="#createrefund"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>create<wbr/>Refund</span></a></div></details></div></details></div>
 <div class="site-menu">
 <nav class="tsd-navigation"><a href="../modules.html">TFG · Plataforma de venta de entradas sinc</a>
 <ul class="tsd-small-nested-navigation" id="tsd-nav-container">
