@@ -11,7 +11,7 @@ const purchaseService = new PurchaseService(purchaseRepository);
  * Valida los datos de entrada, delega la creación de la compra al servicio
  * y devuelve el resultado con el código HTTP correspondiente.
  *
- * @param c . Contexto de Hono que contiene la petición y permite generar la respuesta.
+ * @param c - Contexto de Hono que contiene la petición y permite generar la respuesta.
  * @returns La compra creada (201), un error de validación (400) o un error gestionado por handleError.
  */
 export const createPurchase = async (c: Context) => {

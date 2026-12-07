@@ -1,4 +1,4 @@
-import { sql } from "./db/connection";
+import { sql } from "../src/db/connection";
 import { parse } from "csv-parse/sync";
 
 // Rutas de los CSV

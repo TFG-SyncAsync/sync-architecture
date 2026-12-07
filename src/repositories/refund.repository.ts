@@ -2,8 +2,25 @@ import type { ICreateRefund, ICreateRefundDetail, IRefund } from "../models/refu
 import { DomainError } from "../errors/domain.error";
 import { sql } from "../db/connection";
 
+/**
+ * Gestiona las operaciones de acceso a datos relacionadas con los reembolsos.
+ *
+ * Se encarga de registrar los reembolsos y sus detalles, así como de actualizar
+ * los estados de las entradas, las compras y la disponibilidad de entradas
+ * de los eventos asociados.
+ */
 export class RefundRepository {
 
+    /**
+     * Inserta un nuevo reembolso en la base de datos.
+     *
+     * El reembolso se registra directamente con estado APPROVED y se establece
+     * la fecha de resolución en el momento de su creación.
+     *
+     * @param data - Datos necesarios para crear el reembolso.
+     * @param tx - Transacción de base de datos en la que se ejecutará la operación.
+     * @returns El reembolso creado con los datos devueltos por la base de datos.
+     */
     async insertRefund(data: ICreateRefund, tx: any): Promise<IRefund> {
         const [refund] = await tx`
             INSERT INTO refunds (purchase_id, amount, status, resolved_at)
@@ -19,6 +36,17 @@ export class RefundRepository {
         return refund;
     }
 
+    /**
+     * Inserta los detalles asociados a un reembolso.
+     *
+     * Cada detalle relaciona una entrada con el importe correspondiente
+     * que se le va a reembolsar.
+     *
+     * @param refundId - Identificador del reembolso al que pertenecen los detalles.
+     * @param details - Lista de entradas e importes que se van a reembolsar.
+     * @param tx - Transacción de base de datos en la que se ejecutará la operación.
+     * @returns Los detalles insertados con los datos devueltos por la base de datos.
+     */
     async insertRefundDetails(refundId: number, details: ICreateRefundDetail[], tx: any) {
         const refundDetails = details.map((detail) => ({
             refund_id: refundId,
@@ -35,6 +63,24 @@ export class RefundRepository {
         `;
     }
 
+    /**
+     * Registra un reembolso y actualiza las entidades relacionadas
+     * dentro de una única transacción.
+     *
+     * Comprueba que la compra exista, valida que las entradas pertenezcan
+     * a dicha compra y que todavía estén disponibles para ser reembolsadas.
+     * Posteriormente, registra el reembolso y sus detalles, actualiza el
+     * estado de la compra y devuelve las entradas al inventario del evento.
+     *
+     * Si alguna operación falla, la transacción se revierte para evitar
+     * que la base de datos quede en un estado inconsistente.
+     *
+     * @param data - Datos generales del reembolso.
+     * @param details - Entradas e importes individuales que se desean reembolsar.
+     * @returns El reembolso creado.
+     * @throws DomainError - Si la compra no existe o alguna entrada no pertenece
+     * a la compra o ya ha sido reembolsada.
+     */
     async createRefund(data: ICreateRefund, details: ICreateRefundDetail[]): Promise<IRefund> {
         return await sql.begin(async (tx) => {
 
